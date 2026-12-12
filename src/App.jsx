@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useLayoutEffect } from "react";
 import PhotoGallery from "./components/PhotoGallery";
 
 import {
@@ -610,6 +610,18 @@ function VedaVyskumPage() {
 export default function OZApiteraWebsite() {
   const navigate = useNavigate();
   const location = useLocation();
+
+    /* AUTOMATICKÉ POSUNUTIE NA ZAČIATOK STRÁNKY */
+
+  useLayoutEffect(() => {
+    if (!location.hash) {
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: "instant",
+      });
+    }
+  }, [location.pathname, location.hash]);
 
   const [showAboutMenu, setShowAboutMenu] = useState(false);
   const [showActivitiesMenu, setShowActivitiesMenu] = useState(false);

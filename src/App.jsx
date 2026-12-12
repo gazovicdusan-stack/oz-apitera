@@ -1,4 +1,5 @@
 import { useState } from "react";
+import PhotoGallery from "./components/PhotoGallery";
 
 import {
   Routes,
@@ -381,7 +382,16 @@ function UniverzitaLudskostiPage() {
           </p>
         </div>
 
-      </article>
+       </article>
+
+      {/* FOTOGALÉRIA Z PODUJATIA */}
+
+      <PhotoGallery
+        folder="/images/zavar"
+        count={26}
+        title="Fotogaléria z Univerzity ľudskosti"
+      />
+
     </div>
   );
 }

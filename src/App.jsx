@@ -2,6 +2,11 @@ import { useState, useLayoutEffect } from "react";
 import PhotoGallery from "./components/PhotoGallery";
 
 import {
+  dalsieProjekty,
+  VzdelavaciProjektPage,
+} from "./components/VzdelavacieProjekty";
+
+import {
   Routes,
   Route,
   Link,
@@ -130,6 +135,10 @@ function GrantyPage() {
    VZDELÁVANIE
    ========================================================= */
 
+/* =========================================================
+   VZDELÁVANIE
+   ========================================================= */
+
 function VzdelavaniePage() {
   return (
     <div className="page-mobile-wrap" style={pageWrapStyle}>
@@ -156,6 +165,8 @@ function VzdelavaniePage() {
         }}
       >
 
+        {/* NADPIS PROJEKTU */}
+
         <h2
           style={{
             fontSize: "34px",
@@ -176,10 +187,13 @@ function VzdelavaniePage() {
             maxWidth: "850px",
           }}
         >
-          V rámci projektu Včely ľuďom prinášame vzdelávacie
-          aktivity, ktoré prepájajú ľudí s témou včiel,
-          prírody, včelárstva a osvety.
+          V rámci projektu Včely ľuďom prinášame
+          vzdelávacie aktivity, ktoré prepájajú ľudí
+          s témou včiel, prírody, včelárstva a osvety.
         </p>
+
+
+        {/* MRIEŽKA VZDELÁVACÍCH PROJEKTOV */}
 
         <div
           className="education-grid"
@@ -191,12 +205,15 @@ function VzdelavaniePage() {
           }}
         >
 
-          {/* ZAVAR */}
+          {/* =========================================
+              01 - UNIVERZITA ĽUDSKOSTI V ZAVARE
+              ========================================= */}
 
           <Link
             to="/univerzita-ludskosti-v-zavare"
             style={educationCardStyle}
           >
+
             <div style={educationLabelStyle}>
               Vzdelávací projekt
             </div>
@@ -221,15 +238,19 @@ function VzdelavaniePage() {
               objavovanie prírody a sveta včiel na
               Univerzite ľudskosti v Zavare.
             </p>
+
           </Link>
 
 
-          {/* BRATISLAVA */}
+          {/* =========================================
+              02 - BRATISLAVA
+              ========================================= */}
 
           <Link
             to="/vcelarske-vzdelavanie-pre-najmensich-v-bratislave"
             style={educationCardStyle}
           >
+
             <div style={educationLabelStyle}>
               Vzdelávací projekt
             </div>
@@ -250,19 +271,23 @@ function VzdelavaniePage() {
             </div>
 
             <p style={educationTextStyle}>
-              Malí bádatelia objavujú fascinujúci svet včiel
-              prostredníctvom hier a zážitkového vzdelávania
-              v Deutsche Schule Bratislava.
+              Malí bádatelia objavujú fascinujúci svet
+              včiel prostredníctvom hier a zážitkového
+              vzdelávania v Deutsche Schule Bratislava.
             </p>
+
           </Link>
 
 
-          {/* TRNAVA */}
+          {/* =========================================
+              03 - SVETOVÝ DEŇ VČIEL V TRNAVE
+              ========================================= */}
 
           <Link
             to="/svetovy-den-vciel-v-trnave"
             style={educationCardStyle}
           >
+
             <div style={educationLabelStyle}>
               Vzdelávací projekt
             </div>
@@ -287,9 +312,81 @@ function VzdelavaniePage() {
               s odborným vzdelávaním, praktickým workshopom
               a podporou biodiverzity.
             </p>
+
           </Link>
 
+
+          {/* =========================================
+              04 - 12 AUTOMATICKY GENEROVANÉ PROJEKTY
+              ========================================= */}
+
+          {dalsieProjekty.map((projekt) => (
+
+            <Link
+              key={projekt.path}
+              to={projekt.path}
+              style={educationCardStyle}
+            >
+
+              <div style={educationLabelStyle}>
+                Vzdelávací projekt
+              </div>
+
+              <h3 style={educationTitleStyle}>
+                {projekt.title}
+              </h3>
+
+              <div
+                style={{
+                  fontSize: "13px",
+                  color: "#9b6300",
+                  marginBottom: "12px",
+                  fontWeight: "bold",
+                }}
+              >
+                {projekt.date}
+              </div>
+
+              <p style={educationTextStyle}>
+                {projekt.description}
+              </p>
+
+            </Link>
+
+          ))}
+
         </div>
+
+
+        {/* FINANČNÁ PODPORA PROJEKTU */}
+
+        <div
+          style={{
+            marginTop: "32px",
+            padding: "22px",
+            background: "#ffffff",
+            border: "1px solid #ead7ac",
+            borderRadius: "18px",
+          }}
+        >
+
+          <p
+            style={{
+              margin: 0,
+              fontSize: "17px",
+              lineHeight: "1.8",
+              color: "#5a4214",
+              fontWeight: "bold",
+              textAlign: "center",
+            }}
+          >
+            Projekt Včely ľuďom realizujeme s finančnou
+            podporou Nadácie VÚB v rámci programu
+            Atlas envirogranty.
+          </p>
+
+        </div>
+
       </div>
     </div>
   );
@@ -1389,6 +1486,19 @@ export default function OZApiteraWebsite() {
   path="/svetovy-den-vciel-v-trnave"
   element={<SvetovyDenVcielTrnavaPage />}
 />
+
+{/* ĎALŠIE VZDELÁVACIE PROJEKTY */}
+
+{dalsieProjekty.map((projekt) => (
+  <Route
+    key={projekt.path}
+    path={projekt.path}
+    element={
+      <VzdelavaciProjektPage projekt={projekt} />
+    }
+  />
+))}
+
       </Routes>
 
       {/* =====================================================

@@ -133,12 +133,16 @@ function GrantyPage() {
 function VzdelavaniePage() {
   return (
     <div className="page-mobile-wrap" style={pageWrapStyle}>
-      <h1 style={pageTitleStyle}>Vzdelávanie</h1>
+
+      <h1 style={pageTitleStyle}>
+        Vzdelávanie
+      </h1>
 
       <p style={paragraphStyle}>
-        V tejto sekcii môžete prezentovať vzdelávacie aktivity OZ Apitera,
-        workshopy, prednášky, osvetové podujatia a programy pre verejnosť,
-        školy alebo záujemcov o včelárstvo.
+        Prostredníctvom vzdelávacích aktivít, workshopov,
+        prednášok a osvetových podujatí približujeme verejnosti,
+        školám a záujemcom o včelárstvo fascinujúci svet včiel
+        a ich nenahraditeľný význam pre prírodu.
       </p>
 
       <div
@@ -151,6 +155,7 @@ function VzdelavaniePage() {
           boxShadow: "0 8px 24px rgba(0,0,0,0.06)",
         }}
       >
+
         <h2
           style={{
             fontSize: "34px",
@@ -159,7 +164,7 @@ function VzdelavaniePage() {
             color: "#1f1f1f",
           }}
         >
-          Projekt včely ľuďom
+          Projekt Včely ľuďom
         </h2>
 
         <p
@@ -171,18 +176,23 @@ function VzdelavaniePage() {
             maxWidth: "850px",
           }}
         >
-          V rámci projektu včely ľuďom prinášame vzdelávacie aktivity,
-          ktoré prepájajú ľudí s témou včiel, prírody, včelárstva a osvety.
+          V rámci projektu Včely ľuďom prinášame vzdelávacie
+          aktivity, ktoré prepájajú ľudí s témou včiel,
+          prírody, včelárstva a osvety.
         </p>
 
         <div
           className="education-grid"
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+            gridTemplateColumns:
+              "repeat(auto-fit, minmax(280px, 1fr))",
             gap: "20px",
           }}
         >
+
+          {/* ZAVAR */}
+
           <Link
             to="/univerzita-ludskosti-v-zavare"
             style={educationCardStyle}
@@ -195,11 +205,26 @@ function VzdelavaniePage() {
               Univerzita ľudskosti v Zavare
             </h3>
 
+            <div
+              style={{
+                fontSize: "13px",
+                color: "#9b6300",
+                marginBottom: "12px",
+                fontWeight: "bold",
+              }}
+            >
+              14. apríl 2026
+            </div>
+
             <p style={educationTextStyle}>
-              Viac informácií o aktivitách, programe a priebehu vzdelávania
-              v Zavare.
+              Interaktívny včelársky workshop a spoločné
+              objavovanie prírody a sveta včiel na
+              Univerzite ľudskosti v Zavare.
             </p>
           </Link>
+
+
+          {/* BRATISLAVA */}
 
           <Link
             to="/vcelarske-vzdelavanie-pre-najmensich-v-bratislave"
@@ -213,11 +238,57 @@ function VzdelavaniePage() {
               Včelárske vzdelávanie pre najmenších v Bratislave
             </h3>
 
+            <div
+              style={{
+                fontSize: "13px",
+                color: "#9b6300",
+                marginBottom: "12px",
+                fontWeight: "bold",
+              }}
+            >
+              28. apríl 2026
+            </div>
+
             <p style={educationTextStyle}>
-              Predstavenie projektu zameraného na najmenšie deti a ich vzťah
-              k včelám a prírode.
+              Malí bádatelia objavujú fascinujúci svet včiel
+              prostredníctvom hier a zážitkového vzdelávania
+              v Deutsche Schule Bratislava.
             </p>
           </Link>
+
+
+          {/* TRNAVA */}
+
+          <Link
+            to="/svetovy-den-vciel-v-trnave"
+            style={educationCardStyle}
+          >
+            <div style={educationLabelStyle}>
+              Vzdelávací projekt
+            </div>
+
+            <h3 style={educationTitleStyle}>
+              Svetový deň včiel so stredoškolákmi v Trnave
+            </h3>
+
+            <div
+              style={{
+                fontSize: "13px",
+                color: "#9b6300",
+                marginBottom: "12px",
+                fontWeight: "bold",
+              }}
+            >
+              20. máj 2026
+            </div>
+
+            <p style={educationTextStyle}>
+              Oslava Svetového dňa včiel spojená
+              s odborným vzdelávaním, praktickým workshopom
+              a podporou biodiverzity.
+            </p>
+          </Link>
+
         </div>
       </div>
     </div>
@@ -517,6 +588,147 @@ function VzdelavanieNajmensichPage() {
         </div>
 
       </article>
+    </div>
+  );
+}
+
+/* =========================================================
+   SVETOVÝ DEŇ VČIEL SO STREDOŠKOLÁKMI V TRNAVE
+   ========================================================= */
+
+function SvetovyDenVcielTrnavaPage() {
+  return (
+    <div className="page-mobile-wrap" style={pageWrapStyle}>
+
+      <h1 style={pageTitleStyle}>
+        Svetový deň včiel so stredoškolákmi v Trnave
+      </h1>
+
+      <article
+        className="article-card"
+        style={{
+          marginTop: "28px",
+          background:
+            "linear-gradient(to bottom right, #fffdf7, #fff6e5)",
+          border: "1px solid #ead7ac",
+          borderRadius: "26px",
+          padding: "34px",
+          boxShadow: "0 14px 34px rgba(138, 99, 20, 0.10)",
+        }}
+      >
+
+        {/* NADPIS ČLÁNKU */}
+
+        <h2
+          style={{
+            fontSize: "34px",
+            lineHeight: "1.3",
+            marginTop: 0,
+            marginBottom: "18px",
+            color: "#1f1f1f",
+          }}
+        >
+          Svetový deň včiel so stredoškolákmi v Trnave
+        </h2>
+
+
+        {/* DÁTUM A MIESTO */}
+
+        <div
+          style={{
+            display: "inline-block",
+            background: "#fff3d6",
+            color: "#9b6300",
+            padding: "8px 14px",
+            borderRadius: "16px",
+            fontSize: "14px",
+            fontWeight: "bold",
+            marginBottom: "24px",
+            maxWidth: "100%",
+          }}
+        >
+          20. máj 2026 | SOŠ poľnohospodárstva a služieb
+          na vidieku, Trnava
+        </div>
+
+
+        {/* ÚVODNÁ FOTOGRAFIA - DOPLNÍME NESKÔR */}
+
+
+        {/* TEXT ČLÁNKU */}
+
+        <p style={paragraphStyle}>
+          Svetový deň včiel sme v rámci projektu
+          {" "}<strong>Včely ľuďom</strong>{" "}
+          oslávili so žiakmi Strednej odbornej školy
+          poľnohospodárstva a služieb na vidieku v Trnave.
+          Tentokrát sme sa do sveta včiel ponorili o niečo
+          hlbšie a venovali sa nielen ich významu pre prírodu,
+          ale aj morfológii, anatómii, komunikácii, fungovaniu
+          včelstva a zaujímavostiam zo života včely medonosnej.
+          Žiakom sme priblížili aj včelársku prax, jednotlivé
+          včelie produkty a rozmanitosť druhov medu.
+        </p>
+
+        <p style={paragraphStyle}>
+          V praktickej časti si žiaci vyskúšali prácu
+          so stereomikroskopom a svetelným mikroskopom,
+          pomocou ktorého pozorovali preparáty včelích krídel,
+          nôh a ústneho ústrojenstva. Svoje poznatky si
+          rozšírili prácou s 3D anatomickým modelom včely
+          a pozorovaním živých včiel v prezentačnom úli.
+          Nechýbali ani ukážky včelárskeho náradia,
+          skúšanie ochranného včelárskeho odevu a výroba
+          vlastných sviečok z včelieho vosku. Na záver si
+          žiaci overili získané vedomosti v interaktívnom
+          kvíze Kahoot!, v ktorom súťažili o tematické ceny.
+        </p>
+
+        <p style={paragraphStyle}>
+          Každý účastník si z workshopu odniesol vlastnoručne
+          vyrobenú sviečku a malý pohár medu. Škole sme zároveň
+          darovali lipu malolistú určenú na výsadbu v školskej
+          záhrade, ktorá bude v budúcnosti zdrojom potravy
+          pre včely a ďalšie opeľovače. Ďakujeme škole
+          za spoluprácu a žiakom za aktívne zapojenie,
+          zvedavosť a záujem o svet včiel. Sme radi, že sme
+          Svetový deň včiel mohli osláviť práve spoločným
+          vzdelávaním a podporou biodiverzity.
+        </p>
+
+
+        {/* FINANČNÁ PODPORA */}
+
+        <div
+          style={{
+            marginTop: "30px",
+            padding: "20px",
+            background: "#ffffff",
+            border: "1px solid #ead7ac",
+            borderRadius: "18px",
+          }}
+        >
+          <p
+            style={{
+              margin: 0,
+              fontSize: "17px",
+              lineHeight: "1.8",
+              color: "#5a4214",
+              fontWeight: "bold",
+            }}
+          >
+            Projekt Včely ľuďom realizujeme s finančnou
+            podporou Nadácie VÚB v rámci programu
+            Atlas envirogranty.
+          </p>
+        </div>
+
+      </article>
+
+
+      {/* FOTOGALÉRIA - DOPLNÍME NESKÔR */}
+
+
     </div>
   );
 }
@@ -1172,6 +1384,11 @@ export default function OZApiteraWebsite() {
           path="/vcelarske-vzdelavanie-pre-najmensich-v-bratislave"
           element={<VzdelavanieNajmensichPage />}
         />
+
+        <Route
+  path="/svetovy-den-vciel-v-trnave"
+  element={<SvetovyDenVcielTrnavaPage />}
+/>
       </Routes>
 
       {/* =====================================================

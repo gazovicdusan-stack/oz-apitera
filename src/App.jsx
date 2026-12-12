@@ -231,22 +231,96 @@ function VzdelavaniePage() {
 }
 
 
-function UniverzitaLudskostiPage() {
+function UniverzitaLudskostiZavarPage() {
   return (
-    <div className="page-mobile-wrap" style={pageWrapStyle}>
-      <h1 style={pageTitleStyle}>
-        Univerzita ľudskosti v Zavare
-      </h1>
+    <div style={pageWrapStyle}>
+      <h1 style={pageTitleStyle}>Univerzita ľudskosti v Zavare</h1>
+
+      <div
+        style={{
+          display: "inline-block",
+          background: "#fff3d6",
+          color: "#9b6300",
+          padding: "8px 14px",
+          borderRadius: "999px",
+          fontSize: "14px",
+          fontWeight: "bold",
+          marginBottom: "24px",
+        }}
+      >
+        14. apríl 2026 | Kultúrny dom, Zavar
+      </div>
+
+      <h2
+        style={{
+          fontSize: "32px",
+          marginBottom: "20px",
+          color: "#1f1f1f",
+        }}
+      >
+        Svet včiel na Univerzite ľudskosti v Zavare
+      </h2>
 
       <p style={paragraphStyle}>
-        Táto stránka môže slúžiť na predstavenie projektu Univerzita ľudskosti
-        v Zavare, jeho cieľov, programu, partnerov a priebehu realizácie.
+        Prvým krokom nášho projektu <strong>Včely ľuďom</strong> bol interaktívny
+        včelársky workshop, ktorý sme realizovali v rámci podujatia
+        <strong> Univerzita ľudskosti 2026</strong>, organizovaného Domovom
+        sociálnych služieb v Zavare. Podujatie spojilo prijímateľov sociálnych
+        služieb z <strong>12 zariadení Trnavského kraja</strong> a vytvorilo
+        priestor na spoločné objavovanie prírody a sveta včiel.
       </p>
 
       <p style={paragraphStyle}>
-        Môžete sem doplniť fotografie, harmonogram, výstupy projektu
-        a ďalšie informácie o vzdelávacích aktivitách.
+        Účastníkom sme priblížili fascinujúci život <strong>včely medonosnej</strong>,
+        jej význam pri opeľovaní rastlín, fungovanie včelstva, vznik medu a
+        základy včelárstva. Spoločne sme sa na chvíľu stali bádateľmi a
+        pozorovali sme stavbu tela včely pod <strong>stereomikroskopom</strong>,
+        pracovali s <strong>3D anatomickým modelom</strong> a prostredníctvom
+        <strong> prezentačného úľa</strong> nahliadli do života skutočného
+        včelstva.
       </p>
+
+      <p style={paragraphStyle}>
+        Nechýbali ani ukážky <strong>včelárskeho náradia</strong>,
+        <strong> včelích produktov</strong> a tvorivá dielňa, v ktorej si
+        účastníci vyrobili vlastné <strong>sviečky z včelieho vosku</strong>.
+      </p>
+
+      <p style={paragraphStyle}>
+        Každý účastník si odniesol aj <strong>malý pohár medu</strong>. Domovu
+        sociálnych služieb v Zavare sme na pamiatku darovali
+        <strong> lipu určenú na výsadbu v areáli zariadenia</strong>, ktorá sa v
+        budúcnosti môže stať zdrojom potravy pre včely a ďalšie opeľovače.
+      </p>
+
+      <p style={paragraphStyle}>
+        Ďakujeme za možnosť byť súčasťou Univerzity ľudskosti a za príjemné
+        stretnutie plné zvedavosti, nových poznatkov a spoločných zážitkov.
+      </p>
+
+      <div
+        style={{
+          marginTop: "36px",
+          padding: "22px 24px",
+          background: "#fff8ea",
+          border: "1px solid #f0dfb4",
+          borderRadius: "20px",
+          boxShadow: "0 8px 24px rgba(0,0,0,0.05)",
+        }}
+      >
+        <p
+          style={{
+            margin: 0,
+            fontSize: "17px",
+            lineHeight: "1.8",
+            color: "#5a4214",
+            fontWeight: "bold",
+          }}
+        >
+          Projekt Včely ľuďom realizujeme s finančnou podporou Nadácie VÚB v
+          rámci programu Atlas envirogranty.
+        </p>
+      </div>
     </div>
   );
 }

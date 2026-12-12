@@ -8,7 +8,6 @@ import {
   useLocation,
 } from "react-router";
 
-
 /* =========================================================
    DOMOVSKÁ STRÁNKA
    ========================================================= */
@@ -23,7 +22,6 @@ function HomePage() {
     </div>
   );
 }
-
 
 /* =========================================================
    O NÁS
@@ -49,7 +47,6 @@ function OnasPage() {
   );
 }
 
-
 function OApiterePage() {
   return (
     <div className="page-mobile-wrap" style={pageWrapStyle}>
@@ -67,7 +64,6 @@ function OApiterePage() {
     </div>
   );
 }
-
 
 function NasTimPage() {
   return (
@@ -88,7 +84,6 @@ function NasTimPage() {
   );
 }
 
-
 function NaseVcelnicePage() {
   return (
     <div className="page-mobile-wrap" style={pageWrapStyle}>
@@ -106,7 +101,6 @@ function NaseVcelnicePage() {
     </div>
   );
 }
-
 
 /* =========================================================
    GRANTY
@@ -130,7 +124,6 @@ function GrantyPage() {
     </div>
   );
 }
-
 
 /* =========================================================
    VZDELÁVANIE
@@ -230,101 +223,121 @@ function VzdelavaniePage() {
   );
 }
 
+/* =========================================================
+   UNIVERZITA ĽUDSKOSTI V ZAVARE
+   ========================================================= */
 
-function UniverzitaLudskostiZavarPage() {
+function UniverzitaLudskostiPage() {
   return (
-    <div style={pageWrapStyle}>
-      <h1 style={pageTitleStyle}>Univerzita ľudskosti v Zavare</h1>
+    <div className="page-mobile-wrap" style={pageWrapStyle}>
+      <h1 style={pageTitleStyle}>
+        Univerzita ľudskosti v Zavare
+      </h1>
 
-      <div
+      <article
+        className="article-card"
         style={{
-          display: "inline-block",
-          background: "#fff3d6",
-          color: "#9b6300",
-          padding: "8px 14px",
-          borderRadius: "999px",
-          fontSize: "14px",
-          fontWeight: "bold",
-          marginBottom: "24px",
+          marginTop: "28px",
+          background:
+            "linear-gradient(to bottom right, #fffdf7, #fff6e5)",
+          border: "1px solid #ead7ac",
+          borderRadius: "26px",
+          padding: "34px",
+          boxShadow: "0 14px 34px rgba(138, 99, 20, 0.10)",
         }}
       >
-        14. apríl 2026 | Kultúrny dom, Zavar
-      </div>
-
-      <h2
-        style={{
-          fontSize: "32px",
-          marginBottom: "20px",
-          color: "#1f1f1f",
-        }}
-      >
-        Svet včiel na Univerzite ľudskosti v Zavare
-      </h2>
-
-      <p style={paragraphStyle}>
-        Prvým krokom nášho projektu <strong>Včely ľuďom</strong> bol interaktívny
-        včelársky workshop, ktorý sme realizovali v rámci podujatia
-        <strong> Univerzita ľudskosti 2026</strong>, organizovaného Domovom
-        sociálnych služieb v Zavare. Podujatie spojilo prijímateľov sociálnych
-        služieb z <strong>12 zariadení Trnavského kraja</strong> a vytvorilo
-        priestor na spoločné objavovanie prírody a sveta včiel.
-      </p>
-
-      <p style={paragraphStyle}>
-        Účastníkom sme priblížili fascinujúci život <strong>včely medonosnej</strong>,
-        jej význam pri opeľovaní rastlín, fungovanie včelstva, vznik medu a
-        základy včelárstva. Spoločne sme sa na chvíľu stali bádateľmi a
-        pozorovali sme stavbu tela včely pod <strong>stereomikroskopom</strong>,
-        pracovali s <strong>3D anatomickým modelom</strong> a prostredníctvom
-        <strong> prezentačného úľa</strong> nahliadli do života skutočného
-        včelstva.
-      </p>
-
-      <p style={paragraphStyle}>
-        Nechýbali ani ukážky <strong>včelárskeho náradia</strong>,
-        <strong> včelích produktov</strong> a tvorivá dielňa, v ktorej si
-        účastníci vyrobili vlastné <strong>sviečky z včelieho vosku</strong>.
-      </p>
-
-      <p style={paragraphStyle}>
-        Každý účastník si odniesol aj <strong>malý pohár medu</strong>. Domovu
-        sociálnych služieb v Zavare sme na pamiatku darovali
-        <strong> lipu určenú na výsadbu v areáli zariadenia</strong>, ktorá sa v
-        budúcnosti môže stať zdrojom potravy pre včely a ďalšie opeľovače.
-      </p>
-
-      <p style={paragraphStyle}>
-        Ďakujeme za možnosť byť súčasťou Univerzity ľudskosti a za príjemné
-        stretnutie plné zvedavosti, nových poznatkov a spoločných zážitkov.
-      </p>
-
-      <div
-        style={{
-          marginTop: "36px",
-          padding: "22px 24px",
-          background: "#fff8ea",
-          border: "1px solid #f0dfb4",
-          borderRadius: "20px",
-          boxShadow: "0 8px 24px rgba(0,0,0,0.05)",
-        }}
-      >
-        <p
+        <h2
           style={{
-            margin: 0,
-            fontSize: "17px",
-            lineHeight: "1.8",
-            color: "#5a4214",
-            fontWeight: "bold",
+            fontSize: "34px",
+            lineHeight: "1.3",
+            marginTop: 0,
+            marginBottom: "18px",
+            color: "#1f1f1f",
           }}
         >
-          Projekt Včely ľuďom realizujeme s finančnou podporou Nadácie VÚB v
-          rámci programu Atlas envirogranty.
+          Svet včiel na Univerzite ľudskosti v Zavare
+        </h2>
+
+        <div
+          style={{
+            display: "inline-block",
+            background: "#fff3d6",
+            color: "#9b6300",
+            padding: "8px 14px",
+            borderRadius: "16px",
+            fontSize: "14px",
+            fontWeight: "bold",
+            marginBottom: "12px",
+            maxWidth: "100%",
+          }}
+        >
+          14. apríl 2026 | Kultúrny dom, Zavar
+        </div>
+
+        <p style={paragraphStyle}>
+          Prvým krokom nášho projektu <strong>Včely ľuďom</strong> bol
+          interaktívny včelársky workshop, ktorý sme realizovali v rámci
+          podujatia Univerzita ľudskosti 2026, organizovaného Domovom
+          sociálnych služieb v Zavare. Podujatie spojilo prijímateľov
+          sociálnych služieb z 12 zariadení Trnavského kraja a vytvorilo
+          priestor na spoločné objavovanie prírody a sveta včiel.
         </p>
-      </div>
+
+        <p style={paragraphStyle}>
+          Účastníkom sme priblížili fascinujúci život včely medonosnej,
+          jej význam pri opeľovaní rastlín, fungovanie včelstva, vznik medu
+          a základy včelárstva. Spoločne sme sa na chvíľu stali bádateľmi
+          a pozorovali sme stavbu tela včely pod stereomikroskopom,
+          pracovali s 3D anatomickým modelom a prostredníctvom
+          prezentačného úľa nahliadli do života skutočného včelstva.
+          Nechýbali ani ukážky včelárskeho náradia, včelích produktov
+          a tvorivá dielňa, v ktorej si účastníci vyrobili vlastné
+          sviečky z včelieho vosku.
+        </p>
+
+        <p style={paragraphStyle}>
+          Každý účastník si odniesol aj malý pohár medu. Domovu sociálnych
+          služieb v Zavare sme na pamiatku darovali lipu určenú na výsadbu
+          v areáli zariadenia, ktorá sa v budúcnosti môže stať zdrojom
+          potravy pre včely a ďalšie opeľovače.
+        </p>
+
+        <p style={paragraphStyle}>
+          Ďakujeme za možnosť byť súčasťou Univerzity ľudskosti a za
+          príjemné stretnutie plné zvedavosti, nových poznatkov
+          a spoločných zážitkov.
+        </p>
+
+        <div
+          style={{
+            marginTop: "30px",
+            padding: "20px",
+            background: "#ffffff",
+            border: "1px solid #ead7ac",
+            borderRadius: "18px",
+          }}
+        >
+          <p
+            style={{
+              margin: 0,
+              fontSize: "17px",
+              lineHeight: "1.8",
+              color: "#5a4214",
+              fontWeight: "bold",
+            }}
+          >
+            Projekt Včely ľuďom realizujeme s finančnou podporou Nadácie
+            VÚB v rámci programu Atlas envirogranty.
+          </p>
+        </div>
+      </article>
     </div>
   );
 }
 
+/* =========================================================
+   VZDELÁVANIE PRE NAJMENŠÍCH
+   ========================================================= */
 
 function VzdelavanieNajmensichPage() {
   return (
@@ -348,24 +361,18 @@ function VzdelavanieNajmensichPage() {
   );
 }
 
-
 /* =========================================================
    VEDA A VÝSKUM
    ========================================================= */
 
 function VedaVyskumPage() {
   return (
-    <div
-      className="page-mobile-wrap"
-      style={pageWrapStyle}
-    >
-      <h1 style={pageTitleStyle}>
-        Veda a výskum
-      </h1>
+    <div className="page-mobile-wrap" style={pageWrapStyle}>
+      <h1 style={pageTitleStyle}>Veda a výskum</h1>
 
       <p style={paragraphStyle}>
-        V tejto sekcii nájdete odborné výstupy, vedecké články a výskumné témy,
-        ktoré súvisia s apiterapiou, včelárstvom, zdravím, prírodou
+        V tejto sekcii nájdete odborné výstupy, vedecké články a výskumné
+        témy, ktoré súvisia s apiterapiou, včelárstvom, zdravím, prírodou
         a rekreačným cestovným ruchom.
       </p>
 
@@ -378,8 +385,7 @@ function VedaVyskumPage() {
           border: "1px solid #ead7ac",
           borderRadius: "26px",
           padding: "34px",
-          boxShadow:
-            "0 14px 34px rgba(138, 99, 20, 0.10)",
+          boxShadow: "0 14px 34px rgba(138, 99, 20, 0.10)",
         }}
       >
         <div
@@ -464,8 +470,7 @@ function VedaVyskumPage() {
               fontWeight: "bold",
               padding: "14px 22px",
               borderRadius: "14px",
-              boxShadow:
-                "0 6px 16px rgba(194,124,0,0.25)",
+              boxShadow: "0 6px 16px rgba(194,124,0,0.25)",
             }}
           >
             Otvoriť článok
@@ -537,7 +542,6 @@ function VedaVyskumPage() {
   );
 }
 
-
 /* =========================================================
    HLAVNÝ KOMPONENT
    ========================================================= */
@@ -546,23 +550,14 @@ export default function OZApiteraWebsite() {
   const navigate = useNavigate();
   const location = useLocation();
 
-  const [showAboutMenu, setShowAboutMenu] =
-    useState(false);
+  const [showAboutMenu, setShowAboutMenu] = useState(false);
+  const [showActivitiesMenu, setShowActivitiesMenu] = useState(false);
 
-  const [showActivitiesMenu, setShowActivitiesMenu] =
-    useState(false);
+  const [showMobileMenu, setShowMobileMenu] = useState(false);
+  const [showMobileAbout, setShowMobileAbout] = useState(false);
+  const [showMobileActivities, setShowMobileActivities] = useState(false);
 
-  const [showMobileMenu, setShowMobileMenu] =
-    useState(false);
-
-  const [showMobileAbout, setShowMobileAbout] =
-    useState(false);
-
-  const [showMobileActivities, setShowMobileActivities] =
-    useState(false);
-
-
-  /* Zavretie celého mobilného menu */
+  /* ZATVORENIE MOBILNÉHO MENU */
 
   const closeMobileMenu = () => {
     setShowMobileMenu(false);
@@ -570,8 +565,7 @@ export default function OZApiteraWebsite() {
     setShowMobileActivities(false);
   };
 
-
-  /* Domov */
+  /* DOMOV */
 
   const goHome = (e) => {
     e.preventDefault();
@@ -593,8 +587,7 @@ export default function OZApiteraWebsite() {
     }
   };
 
-
-  /* Presun na sekciu */
+  /* PRESUN NA SEKCIU */
 
   const goToSection = (sectionId) => (e) => {
     e.preventDefault();
@@ -603,8 +596,7 @@ export default function OZApiteraWebsite() {
       navigate("/");
 
       setTimeout(() => {
-        const el =
-          document.getElementById(sectionId);
+        const el = document.getElementById(sectionId);
 
         if (el) {
           el.scrollIntoView({
@@ -614,8 +606,7 @@ export default function OZApiteraWebsite() {
         }
       }, 150);
     } else {
-      const el =
-        document.getElementById(sectionId);
+      const el = document.getElementById(sectionId);
 
       if (el) {
         el.scrollIntoView({
@@ -626,13 +617,11 @@ export default function OZApiteraWebsite() {
     }
   };
 
-
   return (
     <div
       style={{
         fontFamily: "Arial, sans-serif",
-        background:
-          "linear-gradient(to bottom, #fffdf7, #ffffff)",
+        background: "linear-gradient(to bottom, #fffdf7, #ffffff)",
         color: "#222",
         minHeight: "100vh",
       }}
@@ -647,8 +636,7 @@ export default function OZApiteraWebsite() {
         style={{
           position: "sticky",
           top: 0,
-          background:
-            "rgba(255,255,255,0.95)",
+          background: "rgba(255,255,255,0.95)",
           borderBottom: "1px solid #eee",
           backdropFilter: "blur(8px)",
           zIndex: 10,
@@ -687,8 +675,7 @@ export default function OZApiteraWebsite() {
                 height: "120px",
                 objectFit: "cover",
                 borderRadius: "50%",
-                border:
-                  "2px solid #f0dfb4",
+                border: "2px solid #f0dfb4",
               }}
             />
 
@@ -709,12 +696,10 @@ export default function OZApiteraWebsite() {
                   color: "#666",
                 }}
               >
-                Občianske združenie pre komunitu,
-                pomoc a rozvoj
+                Občianske združenie pre komunitu, pomoc a rozvoj
               </div>
             </div>
           </div>
-
 
           {/* HAMBURGER */}
 
@@ -729,14 +714,11 @@ export default function OZApiteraWebsite() {
               }
             }}
             aria-label={
-              showMobileMenu
-                ? "Zatvoriť menu"
-                : "Otvoriť menu"
+              showMobileMenu ? "Zatvoriť menu" : "Otvoriť menu"
             }
           >
             {showMobileMenu ? "✕" : "☰"}
           </button>
-
 
           {/* DESKTOP MENU */}
 
@@ -750,27 +732,17 @@ export default function OZApiteraWebsite() {
               marginLeft: "auto",
               width: "fit-content",
               minWidth: "620px",
-              justifyContent:
-                "space-between",
-              background:
-                "rgba(255,255,255,0.95)",
+              justifyContent: "space-between",
+              background: "rgba(255,255,255,0.95)",
               padding: "10px 12px",
               borderRadius: "18px",
-              border:
-                "1px solid #ead7ac",
-              boxShadow:
-                "0 10px 28px rgba(138, 99, 20, 0.14)",
+              border: "1px solid #ead7ac",
+              boxShadow: "0 10px 28px rgba(138, 99, 20, 0.14)",
             }}
           >
-
-            <a
-              href="/"
-              onClick={goHome}
-              style={navItemStyle}
-            >
+            <a href="/" onClick={goHome} style={navItemStyle}>
               Domov
             </a>
-
 
             {/* O NÁS */}
 
@@ -780,12 +752,8 @@ export default function OZApiteraWebsite() {
                 display: "flex",
                 alignItems: "center",
               }}
-              onMouseEnter={() =>
-                setShowAboutMenu(true)
-              }
-              onMouseLeave={() =>
-                setShowAboutMenu(false)
-              }
+              onMouseEnter={() => setShowAboutMenu(true)}
+              onMouseLeave={() => setShowAboutMenu(false)}
             >
               <button
                 type="button"
@@ -795,41 +763,30 @@ export default function OZApiteraWebsite() {
               </button>
 
               {showAboutMenu && (
-                <div
-                  style={
-                    goldDropdownMenuStyle
-                  }
-                >
+                <div style={goldDropdownMenuStyle}>
                   <Link
                     to="/o-apitere"
-                    style={
-                      goldDropdownItemStyle
-                    }
+                    style={goldDropdownItemStyle}
                   >
                     O Apitere
                   </Link>
 
                   <Link
                     to="/nas-tim"
-                    style={
-                      goldDropdownItemStyle
-                    }
+                    style={goldDropdownItemStyle}
                   >
                     Náš tím
                   </Link>
 
                   <Link
                     to="/nase-vcelnice"
-                    style={
-                      goldDropdownItemStyle
-                    }
+                    style={goldDropdownItemStyle}
                   >
                     Naše včelnice
                   </Link>
                 </div>
               )}
             </div>
-
 
             {/* AKTIVITY */}
 
@@ -839,12 +796,8 @@ export default function OZApiteraWebsite() {
                 display: "flex",
                 alignItems: "center",
               }}
-              onMouseEnter={() =>
-                setShowActivitiesMenu(true)
-              }
-              onMouseLeave={() =>
-                setShowActivitiesMenu(false)
-              }
+              onMouseEnter={() => setShowActivitiesMenu(true)}
+              onMouseLeave={() => setShowActivitiesMenu(false)}
             >
               <button
                 type="button"
@@ -854,25 +807,17 @@ export default function OZApiteraWebsite() {
               </button>
 
               {showActivitiesMenu && (
-                <div
-                  style={
-                    goldDropdownMenuStyle
-                  }
-                >
+                <div style={goldDropdownMenuStyle}>
                   <Link
                     to="/vzdelavanie"
-                    style={
-                      goldDropdownItemStyle
-                    }
+                    style={goldDropdownItemStyle}
                   >
                     Vzdelávanie
                   </Link>
 
                   <Link
                     to="/veda-a-vyskum"
-                    style={
-                      goldDropdownItemStyle
-                    }
+                    style={goldDropdownItemStyle}
                   >
                     Veda a výskum
                   </Link>
@@ -880,19 +825,13 @@ export default function OZApiteraWebsite() {
               )}
             </div>
 
-
-            <Link
-              to="/granty"
-              style={navItemStyle}
-            >
+            <Link to="/granty" style={navItemStyle}>
               Granty
             </Link>
 
             <a
               href="/#podpora"
-              onClick={
-                goToSection("podpora")
-              }
+              onClick={goToSection("podpora")}
               style={navItemStyle}
             >
               Podporte nás
@@ -900,16 +839,12 @@ export default function OZApiteraWebsite() {
 
             <a
               href="/#kontakt"
-              onClick={
-                goToSection("kontakt")
-              }
+              onClick={goToSection("kontakt")}
               style={navButtonStyle}
             >
               Kontakt
             </a>
-
           </nav>
-
 
           {/* =================================================
               MOBILNÉ MENU
@@ -929,36 +864,23 @@ export default function OZApiteraWebsite() {
                 Domov
               </a>
 
-
               {/* O NÁS */}
 
               <button
                 type="button"
                 className="mobile-menu-dropdown-button"
-                onClick={() =>
-                  setShowMobileAbout(
-                    !showMobileAbout
-                  )
-                }
+                onClick={() => setShowMobileAbout(!showMobileAbout)}
               >
                 <span>O nás</span>
-
-                <span>
-                  {showMobileAbout
-                    ? "−"
-                    : "+"}
-                </span>
+                <span>{showMobileAbout ? "−" : "+"}</span>
               </button>
 
               {showMobileAbout && (
                 <div className="mobile-submenu">
-
                   <Link
                     to="/o-apitere"
                     className="mobile-submenu-item"
-                    onClick={
-                      closeMobileMenu
-                    }
+                    onClick={closeMobileMenu}
                   >
                     O Apitere
                   </Link>
@@ -966,9 +888,7 @@ export default function OZApiteraWebsite() {
                   <Link
                     to="/nas-tim"
                     className="mobile-submenu-item"
-                    onClick={
-                      closeMobileMenu
-                    }
+                    onClick={closeMobileMenu}
                   >
                     Náš tím
                   </Link>
@@ -976,16 +896,12 @@ export default function OZApiteraWebsite() {
                   <Link
                     to="/nase-vcelnice"
                     className="mobile-submenu-item"
-                    onClick={
-                      closeMobileMenu
-                    }
+                    onClick={closeMobileMenu}
                   >
                     Naše včelnice
                   </Link>
-
                 </div>
               )}
-
 
               {/* AKTIVITY */}
 
@@ -993,31 +909,19 @@ export default function OZApiteraWebsite() {
                 type="button"
                 className="mobile-menu-dropdown-button"
                 onClick={() =>
-                  setShowMobileActivities(
-                    !showMobileActivities
-                  )
+                  setShowMobileActivities(!showMobileActivities)
                 }
               >
-                <span>
-                  Aktivity
-                </span>
-
-                <span>
-                  {showMobileActivities
-                    ? "−"
-                    : "+"}
-                </span>
+                <span>Aktivity</span>
+                <span>{showMobileActivities ? "−" : "+"}</span>
               </button>
 
               {showMobileActivities && (
                 <div className="mobile-submenu">
-
                   <Link
                     to="/vzdelavanie"
                     className="mobile-submenu-item"
-                    onClick={
-                      closeMobileMenu
-                    }
+                    onClick={closeMobileMenu}
                   >
                     Vzdelávanie
                   </Link>
@@ -1025,126 +929,78 @@ export default function OZApiteraWebsite() {
                   <Link
                     to="/veda-a-vyskum"
                     className="mobile-submenu-item"
-                    onClick={
-                      closeMobileMenu
-                    }
+                    onClick={closeMobileMenu}
                   >
                     Veda a výskum
                   </Link>
-
                 </div>
               )}
-
 
               <Link
                 to="/granty"
                 className="mobile-menu-item"
-                onClick={
-                  closeMobileMenu
-                }
+                onClick={closeMobileMenu}
               >
                 Granty
               </Link>
-
 
               <a
                 href="/#podpora"
                 className="mobile-menu-item"
                 onClick={(e) => {
-                  goToSection(
-                    "podpora"
-                  )(e);
-
+                  goToSection("podpora")(e);
                   closeMobileMenu();
                 }}
               >
                 Podporte nás
               </a>
 
-
               <a
                 href="/#kontakt"
                 className="mobile-menu-contact"
                 onClick={(e) => {
-                  goToSection(
-                    "kontakt"
-                  )(e);
-
+                  goToSection("kontakt")(e);
                   closeMobileMenu();
                 }}
               >
                 Kontakt
               </a>
-
             </div>
           )}
-
         </div>
       </header>
 
-
       {/* =====================================================
-          ROUTES
+          ROUTES - PODSTRÁNKY
           ===================================================== */}
 
       <Routes>
+        <Route path="/" element={<HomePage />} />
 
-        <Route
-          path="/"
-          element={<HomePage />}
-        />
+        <Route path="/o-nas" element={<OnasPage />} />
 
-        <Route
-          path="/o-nas"
-          element={<OnasPage />}
-        />
+        <Route path="/o-apitere" element={<OApiterePage />} />
 
-        <Route
-          path="/o-apitere"
-          element={<OApiterePage />}
-        />
+        <Route path="/nas-tim" element={<NasTimPage />} />
 
-        <Route
-          path="/nas-tim"
-          element={<NasTimPage />}
-        />
+        <Route path="/nase-vcelnice" element={<NaseVcelnicePage />} />
 
-        <Route
-          path="/nase-vcelnice"
-          element={<NaseVcelnicePage />}
-        />
+        <Route path="/vzdelavanie" element={<VzdelavaniePage />} />
 
-        <Route
-          path="/vzdelavanie"
-          element={<VzdelavaniePage />}
-        />
+        <Route path="/veda-a-vyskum" element={<VedaVyskumPage />} />
 
-        <Route
-          path="/veda-a-vyskum"
-          element={<VedaVyskumPage />}
-        />
-
-        <Route
-          path="/granty"
-          element={<GrantyPage />}
-        />
+        <Route path="/granty" element={<GrantyPage />} />
 
         <Route
           path="/univerzita-ludskosti-v-zavare"
-          element={
-            <UniverzitaLudskostiPage />
-          }
+          element={<UniverzitaLudskostiPage />}
         />
 
         <Route
           path="/vcelarske-vzdelavanie-pre-najmensich-v-bratislave"
-          element={
-            <VzdelavanieNajmensichPage />
-          }
+          element={<VzdelavanieNajmensichPage />}
         />
-
       </Routes>
-
 
       {/* =====================================================
           FOOTER
@@ -1159,7 +1015,6 @@ export default function OZApiteraWebsite() {
           background: "#fffdf9",
         }}
       >
-
         <div
           style={{
             display: "flex",
@@ -1189,7 +1044,6 @@ export default function OZApiteraWebsite() {
             </svg>
           </a>
 
-
           {/* INSTAGRAM */}
 
           <a
@@ -1209,28 +1063,23 @@ export default function OZApiteraWebsite() {
               <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5zm8.95 1.35a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM12 6.86A5.14 5.14 0 1 1 6.86 12 5.14 5.14 0 0 1 12 6.86zm0 1.8A3.34 3.34 0 1 0 15.34 12 3.34 3.34 0 0 0 12 8.66z" />
             </svg>
           </a>
-
         </div>
 
         <div>
           © {new Date().getFullYear()} OZ Apitera.
           Všetky práva vyhradené.
         </div>
-
       </footer>
-
     </div>
   );
 }
-
 
 /* =========================================================
    HERO SECTION
    ========================================================= */
 
 function HeroSection() {
-  const [isFlipped, setIsFlipped] =
-    useState(false);
+  const [isFlipped, setIsFlipped] = useState(false);
 
   return (
     <section
@@ -1240,8 +1089,7 @@ function HeroSection() {
         margin: "0 auto",
         padding: "80px 24px 60px",
         display: "grid",
-        gridTemplateColumns:
-          "repeat(auto-fit, minmax(300px, 1fr))",
+        gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
         gap: "40px",
         alignItems: "center",
       }}
@@ -1250,7 +1098,6 @@ function HeroSection() {
       {/* TEXT */}
 
       <div className="hero-text">
-
         <div
           style={{
             display: "inline-block",
@@ -1266,7 +1113,6 @@ function HeroSection() {
           Spájame ľudí pre dobrú vec
         </div>
 
-
         <h1
           style={{
             fontSize: "56px",
@@ -1277,7 +1123,6 @@ function HeroSection() {
         >
           OZ Apitera
         </h1>
-
 
         <p
           style={{
@@ -1294,7 +1139,6 @@ function HeroSection() {
           včelárstva, vzdelávanie a environmentálnu osvetu.
         </p>
 
-
         <div
           style={{
             display: "flex",
@@ -1302,23 +1146,15 @@ function HeroSection() {
             flexWrap: "wrap",
           }}
         >
-          <Link
-            to="/o-nas"
-            style={primaryButton}
-          >
+          <Link to="/o-nas" style={primaryButton}>
             Zistiť viac
           </Link>
 
-          <a
-            href="/#kontakt"
-            style={secondaryButton}
-          >
+          <a href="/#kontakt" style={secondaryButton}>
             Kontaktovať nás
           </a>
         </div>
-
       </div>
-
 
       {/* OTOČNÁ KARTA */}
 
@@ -1328,37 +1164,23 @@ function HeroSection() {
           background: "white",
           borderRadius: "28px",
           padding: "24px",
-          boxShadow:
-            "0 12px 35px rgba(0,0,0,0.12)",
+          boxShadow: "0 12px 35px rgba(0,0,0,0.12)",
           textAlign: "center",
           perspective: "1000px",
           cursor: "pointer",
         }}
-        onMouseEnter={() =>
-          setIsFlipped(true)
-        }
-        onMouseLeave={() =>
-          setIsFlipped(false)
-        }
-        onClick={() =>
-          setIsFlipped(
-            (prev) => !prev
-          )
-        }
+        onMouseEnter={() => setIsFlipped(true)}
+        onMouseLeave={() => setIsFlipped(false)}
+        onClick={() => setIsFlipped((prev) => !prev)}
       >
-
-        {/* ROTUJÚCI BLOK */}
-
         <div
           className="hero-flip-inner"
           style={{
             position: "relative",
             width: "100%",
             height: "500px",
-            transformStyle:
-              "preserve-3d",
-            transition:
-              "transform 0.7s",
+            transformStyle: "preserve-3d",
+            transition: "transform 0.7s",
             transform: isFlipped
               ? "rotateY(180deg)"
               : "rotateY(0deg)",
@@ -1372,10 +1194,8 @@ function HeroSection() {
               position: "absolute",
               width: "100%",
               height: "100%",
-              backfaceVisibility:
-                "hidden",
-              WebkitBackfaceVisibility:
-                "hidden",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -1393,7 +1213,6 @@ function HeroSection() {
             />
           </div>
 
-
           {/* ZADNÁ STRANA */}
 
           <div
@@ -1402,12 +1221,9 @@ function HeroSection() {
               position: "absolute",
               width: "100%",
               height: "100%",
-              backfaceVisibility:
-                "hidden",
-              WebkitBackfaceVisibility:
-                "hidden",
-              transform:
-                "rotateY(180deg)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+              transform: "rotateY(180deg)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -1416,7 +1232,6 @@ function HeroSection() {
             }}
           >
             <div>
-
               <h3
                 style={{
                   fontSize: "30px",
@@ -1438,25 +1253,17 @@ function HeroSection() {
                 pomoc a rozvoj. Naším cieľom je prepájať ľudí
                 a vytvárať projekty s pozitívnym dopadom.
               </p>
-
             </div>
           </div>
-
         </div>
-
-
-        {/* TEXT LEN PRE MOBIL */}
 
         <div className="mobile-flip-hint">
           Ťuknite na obrázok pre viac informácií
         </div>
-
       </div>
-
     </section>
   );
 }
-
 
 /* =========================================================
    AKTUALITY
@@ -1474,10 +1281,7 @@ function AktualitySection() {
       }}
     >
       <div style={containerStyle}>
-
-        <h2 style={sectionTitle}>
-          Aktuality
-        </h2>
+        <h2 style={sectionTitle}>Aktuality</h2>
 
         <p
           style={{
@@ -1492,16 +1296,13 @@ function AktualitySection() {
           podujatiach, vzdelávacích stretnutiach a komunitných projektoch.
         </p>
 
-
         <div
           style={{
             display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit, minmax(260px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
             gap: "20px",
           }}
         >
-
           <AktualitaCard
             label="Novinka"
             title="Pripravujeme nové podujatia"
@@ -1509,7 +1310,6 @@ function AktualitySection() {
             Už čoskoro zverejníme termíny pripravovaných stretnutí,
             workshopov a komunitných aktivít.
           </AktualitaCard>
-
 
           <AktualitaCard
             label="Oznámenie"
@@ -1519,7 +1319,6 @@ function AktualitySection() {
             ktorí chcú pomôcť našim aktivitám rásť.
           </AktualitaCard>
 
-
           <AktualitaCard
             label="Informácia"
             title="Pracujeme na nových projektoch"
@@ -1527,20 +1326,13 @@ function AktualitySection() {
             Našim cieľom je prinášať zmysluplné iniciatívy v oblasti osvety,
             komunity a podpory včelárstva.
           </AktualitaCard>
-
         </div>
-
       </div>
     </section>
   );
 }
 
-
-function AktualitaCard({
-  label,
-  title,
-  children,
-}) {
+function AktualitaCard({ label, title, children }) {
   return (
     <div
       className="aktualita-card"
@@ -1548,13 +1340,10 @@ function AktualitaCard({
         background: "#fff",
         borderRadius: "22px",
         padding: "24px",
-        border:
-          "1px solid #f1ead8",
-        boxShadow:
-          "0 8px 24px rgba(0,0,0,0.06)",
+        border: "1px solid #f1ead8",
+        boxShadow: "0 8px 24px rgba(0,0,0,0.06)",
       }}
     >
-
       <div
         style={{
           fontSize: "14px",
@@ -1587,11 +1376,9 @@ function AktualitaCard({
       >
         {children}
       </p>
-
     </div>
   );
 }
-
 
 /* =========================================================
    PODPORTE NÁS
@@ -1614,13 +1401,11 @@ function PodporaSection() {
           maxWidth: "1100px",
           margin: "0 auto",
           display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fit, minmax(300px, 1fr))",
+          gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
           gap: "30px",
           alignItems: "center",
         }}
       >
-
         <div>
           <h2
             style={{
@@ -1644,11 +1429,9 @@ function PodporaSection() {
           </p>
         </div>
 
-
         <div
           style={{
-            background:
-              "rgba(255,255,255,0.08)",
+            background: "rgba(255,255,255,0.08)",
             borderRadius: "24px",
             padding: "28px",
           }}
@@ -1656,8 +1439,7 @@ function PodporaSection() {
           <div
             style={{
               fontSize: "14px",
-              textTransform:
-                "uppercase",
+              textTransform: "uppercase",
               letterSpacing: "2px",
               color: "#d9c0a1",
               marginBottom: "16px",
@@ -1673,30 +1455,16 @@ function PodporaSection() {
               fontSize: "18px",
             }}
           >
-            <li>
-              Dobrovoľnícka pomoc
-            </li>
-
-            <li>
-              Finančný príspevok
-            </li>
-
-            <li>
-              Partnerská spolupráca
-            </li>
-
-            <li>
-              Propagácia našich aktivít
-            </li>
+            <li>Dobrovoľnícka pomoc</li>
+            <li>Finančný príspevok</li>
+            <li>Partnerská spolupráca</li>
+            <li>Propagácia našich aktivít</li>
           </ul>
-
         </div>
-
       </div>
     </section>
   );
 }
-
 
 /* =========================================================
    KONTAKT
@@ -1718,17 +1486,12 @@ function KontaktSection() {
           maxWidth: "1100px",
           margin: "0 auto",
           display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fit, minmax(300px, 1fr))",
+          gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
           gap: "30px",
         }}
       >
-
         <div>
-
-          <h2 style={sectionTitle}>
-            Kontakt
-          </h2>
+          <h2 style={sectionTitle}>Kontakt</h2>
 
           <p style={paragraphStyle}>
             Radi sa s vami spojíme. Doplňte sem svoje reálne kontaktné údaje.
@@ -1742,43 +1505,32 @@ function KontaktSection() {
             }}
           >
             <div>
-              <strong>
-                E-mail:
-              </strong>{" "}
+              <strong>E-mail:</strong>{" "}
               info@ozapitera.sk
             </div>
 
             <div>
-              <strong>
-                Telefón:
-              </strong>{" "}
+              <strong>Telefón:</strong>{" "}
               +421 xxx xxx xxx
             </div>
 
             <div>
-              <strong>
-                Adresa:
-              </strong>{" "}
+              <strong>Adresa:</strong>{" "}
               Ulica 123, Mesto
             </div>
           </div>
-
         </div>
-
 
         <div
           className="contact-form-box"
           style={{
             background: "#fff8ea",
-            border:
-              "1px solid #f0dfb4",
+            border: "1px solid #f0dfb4",
             borderRadius: "24px",
             padding: "28px",
-            boxShadow:
-              "0 8px 24px rgba(0,0,0,0.06)",
+            boxShadow: "0 8px 24px rgba(0,0,0,0.06)",
           }}
         >
-
           <h3
             style={{
               fontSize: "28px",
@@ -1795,7 +1547,6 @@ function KontaktSection() {
               marginTop: "18px",
             }}
           >
-
             <input
               type="text"
               placeholder="Meno a priezvisko"
@@ -1814,24 +1565,18 @@ function KontaktSection() {
               style={inputStyle}
             />
 
-            <button
-              style={primaryButtonButton}
-            >
+            <button style={primaryButtonButton}>
               Odoslať správu
             </button>
-
           </div>
-
         </div>
-
       </div>
     </section>
   );
 }
 
-
 /* =========================================================
-   ŠTÝLY
+   SPOLOČNÉ ŠTÝLY
    ========================================================= */
 
 const containerStyle = {
@@ -1839,18 +1584,15 @@ const containerStyle = {
   margin: "0 auto",
 };
 
-
 const sectionStyle = {
   padding: "80px 24px",
 };
-
 
 const sectionTitle = {
   fontSize: "40px",
   marginBottom: "20px",
   color: "#1f1f1f",
 };
-
 
 const paragraphStyle = {
   fontSize: "18px",
@@ -1859,18 +1601,19 @@ const paragraphStyle = {
   maxWidth: "850px",
 };
 
-
 const inputStyle = {
   width: "100%",
   padding: "14px 16px",
   borderRadius: "14px",
   border: "1px solid #ddd",
   fontSize: "16px",
-  fontFamily:
-    "Arial, sans-serif",
+  fontFamily: "Arial, sans-serif",
   boxSizing: "border-box",
 };
 
+/* =========================================================
+   TLAČIDLÁ
+   ========================================================= */
 
 const primaryButton = {
   display: "inline-block",
@@ -1881,7 +1624,6 @@ const primaryButton = {
   textDecoration: "none",
   fontWeight: "bold",
 };
-
 
 const secondaryButton = {
   display: "inline-block",
@@ -1894,7 +1636,6 @@ const secondaryButton = {
   border: "1px solid #ddd",
 };
 
-
 const primaryButtonButton = {
   background: "#c27c00",
   color: "white",
@@ -1906,6 +1647,9 @@ const primaryButtonButton = {
   cursor: "pointer",
 };
 
+/* =========================================================
+   NAVIGÁCIA
+   ========================================================= */
 
 const navItemStyle = {
   textDecoration: "none",
@@ -1916,7 +1660,6 @@ const navItemStyle = {
   whiteSpace: "nowrap",
 };
 
-
 const navButtonStyle = {
   textDecoration: "none",
   background: "#c27c00",
@@ -1924,11 +1667,9 @@ const navButtonStyle = {
   fontWeight: "bold",
   padding: "10px 16px",
   borderRadius: "12px",
-  boxShadow:
-    "0 6px 16px rgba(194,124,0,0.25)",
+  boxShadow: "0 6px 16px rgba(194,124,0,0.25)",
   whiteSpace: "nowrap",
 };
-
 
 const navDropdownTriggerStyle = {
   background: "transparent",
@@ -1940,30 +1681,24 @@ const navDropdownTriggerStyle = {
   cursor: "pointer",
   fontSize: "16px",
   whiteSpace: "nowrap",
-  fontFamily:
-    "Arial, sans-serif",
+  fontFamily: "Arial, sans-serif",
 };
-
 
 const goldDropdownMenuStyle = {
   position: "absolute",
   top: "calc(100% - 2px)",
   left: "0",
   minWidth: "230px",
-  background:
-    "linear-gradient(to bottom, #fffdf6, #fff7e8)",
-  border:
-    "1px solid #ead7ac",
+  background: "linear-gradient(to bottom, #fffdf6, #fff7e8)",
+  border: "1px solid #ead7ac",
   borderRadius: "18px",
-  boxShadow:
-    "0 16px 34px rgba(138, 99, 20, 0.18)",
+  boxShadow: "0 16px 34px rgba(138, 99, 20, 0.18)",
   padding: "12px",
   display: "flex",
   flexDirection: "column",
   gap: "8px",
   zIndex: 50,
 };
-
 
 const goldDropdownItemStyle = {
   textDecoration: "none",
@@ -1973,12 +1708,13 @@ const goldDropdownItemStyle = {
   borderRadius: "12px",
   whiteSpace: "nowrap",
   display: "block",
-  background:
-    "rgba(255,255,255,0.6)",
-  border:
-    "1px solid rgba(234, 215, 172, 0.65)",
+  background: "rgba(255,255,255,0.6)",
+  border: "1px solid rgba(234, 215, 172, 0.65)",
 };
 
+/* =========================================================
+   PODSTRÁNKY
+   ========================================================= */
 
 const pageWrapStyle = {
   maxWidth: "1100px",
@@ -1986,27 +1722,26 @@ const pageWrapStyle = {
   padding: "80px 24px",
 };
 
-
 const pageTitleStyle = {
   fontSize: "48px",
   marginBottom: "24px",
   color: "#1f1f1f",
 };
 
+/* =========================================================
+   VZDELÁVACIE KARTY
+   ========================================================= */
 
 const educationCardStyle = {
   display: "block",
   textDecoration: "none",
   background: "#ffffff",
-  border:
-    "1px solid #f1ead8",
+  border: "1px solid #f1ead8",
   borderRadius: "20px",
   padding: "24px",
-  boxShadow:
-    "0 8px 24px rgba(0,0,0,0.05)",
+  boxShadow: "0 8px 24px rgba(0,0,0,0.05)",
   color: "#222",
 };
-
 
 const educationLabelStyle = {
   fontSize: "14px",
@@ -2015,14 +1750,12 @@ const educationLabelStyle = {
   marginBottom: "10px",
 };
 
-
 const educationTitleStyle = {
   fontSize: "24px",
   marginTop: 0,
   marginBottom: "12px",
   color: "#1f1f1f",
 };
-
 
 const educationTextStyle = {
   fontSize: "16px",
@@ -2031,6 +1764,9 @@ const educationTextStyle = {
   margin: 0,
 };
 
+/* =========================================================
+   SOCIÁLNE SIETE
+   ========================================================= */
 
 const socialIconLinkStyle = {
   width: "44px",
@@ -2041,9 +1777,7 @@ const socialIconLinkStyle = {
   borderRadius: "50%",
   background: "#fff7e8",
   color: "#9b6300",
-  border:
-    "1px solid #ead7ac",
+  border: "1px solid #ead7ac",
   textDecoration: "none",
-  boxShadow:
-    "0 6px 16px rgba(138, 99, 20, 0.10)",
+  boxShadow: "0 6px 16px rgba(138, 99, 20, 0.10)",
 };

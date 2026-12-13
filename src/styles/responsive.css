@@ -2911,3 +2911,584 @@ span {
   }
 
 }
+
+/* =========================================================
+   OZ APITERA - PODPORTE NÁS
+   ========================================================= */
+
+.podpora-section > .support-container {
+  display: block !important;
+
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto;
+  padding: 0 !important;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ÚVOD SEKCIE
+   ========================================================= */
+
+.support-intro {
+  margin-bottom: 36px;
+}
+
+.support-heading {
+  font-size: 40px;
+
+  line-height: 1.2;
+
+  color: #ffffff;
+
+  margin: 0 0 24px;
+}
+
+.support-intro p {
+  max-width: 950px;
+
+  font-size: 18px;
+
+  line-height: 1.85;
+
+  color: #e7d8c5;
+
+  margin: 0 0 18px;
+}
+
+
+/* =========================================================
+   HLAVNÁ KARTA - 2 % Z DANE
+   ========================================================= */
+
+.support-tax-card {
+  position: relative;
+
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 42px;
+
+  background: linear-gradient(
+    135deg,
+    #4a3a24,
+    #3b2e1c
+  );
+
+  border: 1px solid rgba(234, 197, 119, 0.25);
+
+  border-radius: 28px;
+
+  text-align: center;
+
+  box-shadow:
+    0 14px 40px rgba(0, 0, 0, 0.14);
+}
+
+
+/* NADPIS KARTY */
+
+.support-tax-title {
+  color: #eac577;
+
+  font-size: 32px;
+  line-height: 1.3;
+
+  margin: 0 0 14px;
+
+  font-weight: bold;
+}
+
+
+/* VÝRAZNÉ ČÍSLO 2 % */
+
+.support-tax-number {
+  font-size: clamp(90px, 12vw, 150px);
+
+  font-weight: 800;
+
+  line-height: 1.1;
+
+  letter-spacing: 3px;
+
+  color: #f0cb7b;
+
+  margin: 12px 0 28px;
+
+  text-shadow:
+    0 4px 20px rgba(234, 197, 119, 0.15);
+}
+
+
+/* HLAVNÝ TEXT */
+
+.support-tax-lead {
+  max-width: 800px;
+
+  margin: 0 auto 24px;
+
+  font-size: 22px;
+  font-weight: bold;
+
+  line-height: 1.7;
+
+  color: #fff3dc;
+}
+
+
+/* DOPLŇUJÚCI TEXT */
+
+.support-tax-text {
+  max-width: 800px;
+
+  margin: 0 auto 18px;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: #e7d8c5;
+}
+
+
+/* POĎAKOVANIE */
+
+.support-tax-thanks {
+  margin-top: 30px;
+
+  padding-top: 26px;
+
+  border-top: 1px solid
+    rgba(234, 197, 119, 0.25);
+
+  font-size: 19px;
+
+  font-weight: bold;
+
+  color: #eac577;
+}
+
+
+/* =========================================================
+   ĎALŠIE MOŽNOSTI PODPORY
+   ========================================================= */
+
+.support-other {
+  margin-top: 46px;
+}
+
+.support-other-heading {
+  color: #ffffff;
+
+  font-size: 32px;
+
+  margin: 0 0 26px;
+}
+
+
+/* JEDNOTLIVÉ MOŽNOSTI PODPORY */
+
+.support-option {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 24px;
+
+  padding: 28px 0;
+
+  border-bottom: 1px solid
+    rgba(234, 197, 119, 0.20);
+}
+
+
+/* IKONA */
+
+.support-option-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  height: 64px;
+
+  flex-shrink: 0;
+
+  background: rgba(234, 197, 119, 0.08);
+
+  border: 1px solid
+    rgba(234, 197, 119, 0.20);
+
+  border-radius: 18px;
+
+  color: #eac577;
+}
+
+
+/* OBSAH MOŽNOSTI PODPORY */
+
+.support-option-content {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.support-option-content h4 {
+  font-size: 22px;
+
+  line-height: 1.5;
+
+  color: #ffffff;
+
+  margin: 0 0 12px;
+}
+
+.support-option-content p {
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: #e7d8c5;
+
+  margin: 0 0 18px;
+}
+
+
+/* =========================================================
+   ODKAZ NA KONTAKT
+   ========================================================= */
+
+.support-contact-link {
+  display: inline-block;
+
+  color: #eac577;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  text-decoration: none;
+
+  border-bottom: 1px solid transparent;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.support-contact-link:hover {
+  color: #ffe1a3;
+
+  border-bottom-color: #ffe1a3;
+}
+
+
+/* =========================================================
+   SOCIÁLNE SIETE
+   ========================================================= */
+
+.support-socials {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  margin-top: 22px;
+}
+
+.support-social-link {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  padding: 12px 20px;
+
+  background: rgba(234, 197, 119, 0.08);
+
+  border: 1px solid
+    rgba(234, 197, 119, 0.25);
+
+  border-radius: 14px;
+
+  color: #eac577;
+
+  font-size: 15px;
+  font-weight: bold;
+
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.support-social-link:hover {
+  background: #eac577;
+
+  color: #2f2416;
+
+  transform: translateY(-3px);
+}
+
+
+/* OVLÁDANIE KLÁVESNICOU */
+
+.support-social-link:focus-visible,
+.support-contact-link:focus-visible {
+  outline: 3px solid #eac577;
+
+  outline-offset: 4px;
+}
+
+
+/* =========================================================
+   ZÁVEREČNÁ MYŠLIENKA
+   ========================================================= */
+
+.support-final-message {
+  margin-top: 40px;
+
+  padding: 10px 0 0 !important;
+
+  text-align: center;
+}
+
+.support-final-message p {
+  color: #eac577;
+
+  font-size: 24px;
+
+  line-height: 1.6;
+
+  font-weight: bold;
+  font-style: italic;
+
+  margin: 0 0 12px;
+}
+
+.support-final-message span {
+  color: #cbb99c;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   TABLETY
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .support-heading {
+    font-size: 34px !important;
+  }
+
+  .support-intro p {
+    font-size: 17px !important;
+  }
+
+  .support-tax-card {
+    padding: 32px;
+
+    border-radius: 24px;
+  }
+
+  .support-tax-title {
+    font-size: 28px !important;
+  }
+
+  .support-tax-lead {
+    font-size: 20px !important;
+  }
+
+  .support-other-heading {
+    font-size: 28px !important;
+  }
+
+  .support-option {
+    gap: 18px;
+  }
+
+  .support-option-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILY
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .support-intro {
+    margin-bottom: 26px;
+  }
+
+  .support-heading {
+    font-size: 30px !important;
+
+    text-align: center;
+  }
+
+  .support-intro p {
+    font-size: 16px !important;
+
+    line-height: 1.75 !important;
+  }
+
+  .support-tax-card {
+    padding: 26px 20px;
+
+    border-radius: 20px;
+  }
+
+  .support-tax-title {
+    font-size: 25px !important;
+  }
+
+  .support-tax-number {
+    font-size: 100px;
+
+    margin: 14px 0 22px;
+  }
+
+  .support-tax-lead {
+    font-size: 18px !important;
+
+    line-height: 1.65 !important;
+  }
+
+  .support-tax-text {
+    font-size: 15px !important;
+  }
+
+  .support-tax-thanks {
+    font-size: 16px;
+
+    margin-top: 24px;
+
+    padding-top: 20px;
+  }
+
+  .support-other {
+    margin-top: 32px;
+  }
+
+  .support-other-heading {
+    font-size: 26px !important;
+  }
+
+  .support-option {
+    gap: 14px;
+
+    padding: 24px 0;
+  }
+
+  .support-option-icon {
+    width: 46px;
+    height: 46px;
+
+    border-radius: 12px;
+  }
+
+  .support-option-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .support-option-content h4 {
+    font-size: 18px;
+  }
+
+  .support-option-content p {
+    font-size: 15px !important;
+
+    line-height: 1.75 !important;
+  }
+
+  .support-socials {
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .support-social-link {
+    width: 100%;
+
+    box-sizing: border-box;
+  }
+
+  .support-final-message {
+    margin-top: 30px;
+  }
+
+  .support-final-message p {
+    font-size: 20px !important;
+  }
+
+}
+
+
+/* =========================================================
+   MALÉ MOBILY
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .support-tax-card {
+    padding: 24px 16px;
+  }
+
+  .support-tax-number {
+    font-size: 90px;
+  }
+
+  .support-tax-title {
+    font-size: 23px !important;
+  }
+
+  .support-option {
+    gap: 12px;
+  }
+
+  .support-option-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .support-option-content h4 {
+    font-size: 17px;
+  }
+
+}
+
+
+/* =========================================================
+   OBMEDZENIE ANIMÁCIÍ
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .support-social-link,
+  .support-contact-link {
+    transition: none;
+  }
+
+  .support-social-link:hover {
+    transform: none;
+  }
+
+}

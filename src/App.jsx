@@ -3034,72 +3034,318 @@ function PodporaSection() {
         scrollMarginTop: "170px",
       }}
     >
-      <div
-        style={{
-          maxWidth: "1100px",
-          margin: "0 auto",
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-          gap: "30px",
-          alignItems: "center",
-        }}
-      >
-        <div>
-          <h2
-            style={{
-              fontSize: "40px",
-              marginBottom: "20px",
-            }}
-          >
+
+      <div className="support-container">
+
+        {/* =================================================
+            ÚVOD SEKCIE
+            ================================================= */}
+
+        <div className="support-intro">
+
+          <h2 className="support-heading">
             Podporte nás
           </h2>
 
-          <p
-            style={{
-              fontSize: "18px",
-              lineHeight: "1.8",
-              color: "#e7d8c5",
-            }}
-          >
-            Pomôžte nám realizovať ďalšie projekty a aktivity.
-            Podporiť nás môžete finančne, dobrovoľníckou pomocou
-            alebo partnerskou spoluprácou.
+          <p>
+            Pomôžte nám rozvíjať včelárstvo,
+            prinášať environmentálne vzdelávanie
+            medzi ľudí, podporovať biodiverzitu
+            a pretavovať naše odborné záujmy
+            do zmysluplných projektov.
           </p>
+
+          <p>
+            Aj vďaka vašej podpore môžeme vytvárať
+            nové príležitosti na vzdelávanie,
+            rozvíjať vedeckú a odbornú činnosť
+            a sprístupňovať svet včiel ľuďom
+            bez ohľadu na ich vek či životné okolnosti.
+          </p>
+
+          <p>
+            Každá forma podpory nám pomáha pokračovať
+            v tom, čomu veríme a čo má pre nás
+            skutočný zmysel.
+          </p>
+
         </div>
 
-        <div
-          style={{
-            background: "rgba(255,255,255,0.08)",
-            borderRadius: "24px",
-            padding: "28px",
-          }}
-        >
+
+        {/* =================================================
+            DARUJTE NÁM 2 % Z DANE
+            ================================================= */}
+
+        <article className="support-tax-card">
+
+          <h3 className="support-tax-title">
+            Darujte nám 2 % z dane
+          </h3>
+
+
+          {/* VÝRAZNÉ 2 % */}
+
           <div
-            style={{
-              fontSize: "14px",
-              textTransform: "uppercase",
-              letterSpacing: "2px",
-              color: "#d9c0a1",
-              marginBottom: "16px",
-            }}
+            className="support-tax-number"
+            aria-hidden="true"
           >
-            Možnosti podpory
+            2 %
           </div>
 
-          <ul
-            style={{
-              paddingLeft: "20px",
-              lineHeight: "2",
-              fontSize: "18px",
-            }}
-          >
-            <li>Dobrovoľnícka pomoc</li>
-            <li>Finančný príspevok</li>
-            <li>Partnerská spolupráca</li>
-            <li>Propagácia našich aktivít</li>
-          </ul>
+
+          {/* HLAVNÝ TEXT */}
+
+          <p className="support-tax-lead">
+            Vaše 2 % môžu pomôcť rozvíjať svet
+            včelárstva, vzdelávania, vedy
+            a ochrany prírody.
+          </p>
+
+          <p className="support-tax-text">
+            Občianske združenie Apitera je oprávneným
+            prijímateľom podielu zaplatenej dane.
+            Poukázaním 2 % nás môžete podporiť
+            bez toho, aby vás to stálo
+            čokoľvek navyše.
+          </p>
+
+          <p className="support-tax-text">
+            Pomôžte nám premieňať naše vízie
+            na skutočné aktivity pre ľudí a prírodu.
+          </p>
+
+
+          {/* POĎAKOVANIE */}
+
+          <div className="support-tax-thanks">
+
+            Ďakujeme za vašu dôveru a podporu.
+
+          </div>
+
+        </article>
+
+
+        {/* =================================================
+            ĎALŠIE MOŽNOSTI PODPORY
+            ================================================= */}
+
+        <section className="support-other">
+
+          <h3 className="support-other-heading">
+            Ďalšie možnosti podpory
+          </h3>
+
+
+          {/* PARTNERSKÁ A ODBORNÁ SPOLUPRÁCA */}
+
+          <article className="support-option">
+
+            <div className="support-option-icon">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m11 17 2 2a2 2 0 0 0 3-3" />
+                <path d="m14 14 2.5 2.5a2 2 0 0 0 3-3L15 9" />
+                <path d="m18 13 3-3-4-5-4 2" />
+                <path d="m3 10 4-5 5 2-4 4a2 2 0 0 0 3 3l2-2" />
+                <path d="m3 10-1 3 6 6a2 2 0 0 0 3-3" />
+              </svg>
+
+            </div>
+
+            <div className="support-option-content">
+
+              <h4>
+                Partnerská a odborná spolupráca
+              </h4>
+
+              <p>
+                Sme otvorení spolupráci s jednotlivcami,
+                vzdelávacími a vedeckými inštitúciami,
+                organizáciami a partnermi, s ktorými
+                nás spájajú spoločné hodnoty a záujmy.
+              </p>
+
+              <a
+                href="#kontakt"
+                className="support-contact-link"
+                onClick={(event) => {
+                  event.preventDefault();
+
+                  document
+                    .getElementById("kontakt")
+                    ?.scrollIntoView({
+                      behavior: "smooth",
+                      block: "start",
+                    });
+                }}
+              >
+                Kontaktujte nás →
+              </a>
+
+            </div>
+
+          </article>
+
+
+          {/* ZDIEĽANIE NAŠICH AKTIVÍT */}
+
+          <article className="support-option">
+
+            <div className="support-option-icon">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <path d="m8.6 10.5 6.8-4" />
+                <path d="m8.6 13.5 6.8 4" />
+              </svg>
+
+            </div>
+
+            <div className="support-option-content">
+
+              <h4>
+                Zdieľanie našich aktivít a šírenie
+                povedomia o našej činnosti
+              </h4>
+
+              <p>
+                Podporiť nás môžete aj tým, že o Apitere
+                poviete svojim známym alebo budete
+                zdieľať naše aktivity. Aj tak nám
+                pomáhate rozširovať dosah našej práce.
+              </p>
+
+
+              {/* SOCIÁLNE SIETE */}
+
+              <div className="support-socials">
+
+                {/* FACEBOOK */}
+
+                <a
+                  href="https://www.facebook.com/profile.php?id=61583201130492"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="support-social-link"
+                  aria-label="Apitera na Facebooku"
+                >
+
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="23"
+                    height="23"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path d="M22 12.07C22 6.49 17.52 2 12 2S2 6.49 2 12.07C2 17.11 5.66 21.29 10.44 22v-7.06H7.9v-2.87h2.54V9.41c0-2.52 1.49-3.91 3.78-3.91 1.1 0 2.25.2 2.25.2v2.48h-1.27c-1.25 0-1.64.78-1.64 1.58v1.89h2.79l-.45 2.87h-2.34V22C18.34 21.29 22 17.11 22 12.07z" />
+                  </svg>
+
+                  Facebook
+
+                </a>
+
+
+                {/* INSTAGRAM */}
+
+                <a
+                  href="https://www.instagram.com/apitera.oz/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="support-social-link"
+                  aria-label="Apitera na Instagrame"
+                >
+
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="23"
+                    height="23"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect
+                      x="3"
+                      y="3"
+                      width="18"
+                      height="18"
+                      rx="5"
+                    />
+
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="4"
+                    />
+
+                    <circle
+                      cx="17.5"
+                      cy="6.5"
+                      r="1"
+                      fill="currentColor"
+                      stroke="none"
+                    />
+
+                  </svg>
+
+                  Instagram
+
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+        </section>
+
+
+        {/* =================================================
+            ZÁVEREČNÁ MYŠLIENKA
+            ================================================= */}
+
+        <div className="support-final-message">
+
+          <p>
+            Pre včely. Pre ľudí. Pre prírodu.
+          </p>
+
+          <span>
+            Ďakujeme, že ste súčasťou našej cesty.
+          </span>
+
         </div>
+
       </div>
+
     </section>
   );
 }

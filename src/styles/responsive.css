@@ -1325,3 +1325,426 @@ span {
     transition: none;
   }
 }
+
+/* =========================================================
+   OZ APITERA - GRANTY
+   ========================================================= */
+
+
+/* =========================================================
+   ROK REALIZÁCIE
+   ========================================================= */
+
+.grant-year {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  margin-top: 30px;
+  margin-bottom: 24px;
+}
+
+.grant-year span {
+  font-size: 34px;
+  font-weight: bold;
+  color: #9b6300;
+}
+
+.grant-year-line {
+  flex: 1;
+  height: 2px;
+
+  background: linear-gradient(
+    to right,
+    #d9b66d,
+    transparent
+  );
+}
+
+
+/* =========================================================
+   KARTA GRANTU
+   ========================================================= */
+
+.grant-card {
+  width: 100%;
+
+  padding: 34px;
+  margin-bottom: 30px;
+
+  background: linear-gradient(
+    to bottom right,
+    #fffdf7,
+    #fff6e5
+  );
+
+  border: 1px solid #ead7ac;
+  border-radius: 26px;
+
+  box-shadow:
+    0 14px 34px rgba(138, 99, 20, 0.10);
+}
+
+
+/* =========================================================
+   LOGO POSKYTOVATEĽA GRANTU
+   ========================================================= */
+
+.grant-logo-box {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+  margin-bottom: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #eee9df;
+  border-radius: 20px;
+}
+
+.grant-logo {
+  display: block;
+
+  width: 100%;
+  max-width: 380px;
+
+  height: auto;
+  max-height: 150px;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   NADPIS PROJEKTU
+   ========================================================= */
+
+.grant-title-row {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin-bottom: 26px;
+}
+
+.grant-title-row h2 {
+  margin: 0;
+
+  font-size: 34px;
+  color: #1f1f1f;
+}
+
+
+/* =========================================================
+   STAV PROJEKTU
+   ========================================================= */
+
+.grant-status {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 9px 16px;
+
+  background: #e8f4e9;
+  color: #28743a;
+
+  border: 1px solid #c9e5cd;
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: bold;
+}
+
+
+/* =========================================================
+   INFORMÁCIE O GRANTE
+   ========================================================= */
+
+.grant-details {
+  margin: 0 0 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #eee4cf;
+  border-radius: 18px;
+
+  padding: 8px 24px;
+}
+
+.grant-detail-row {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr) minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #f0e8d8;
+}
+
+.grant-detail-row:last-child {
+  border-bottom: none;
+}
+
+.grant-detail-row dt {
+  color: #777;
+
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.grant-detail-row dd {
+  margin: 0;
+
+  color: #333;
+
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   TLAČIDLÁ A ODKAZY
+   ========================================================= */
+
+.grant-actions {
+  display: flex;
+
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.grant-primary-button,
+.grant-secondary-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+
+  padding: 14px 22px;
+
+  border-radius: 14px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  text-decoration: none;
+  text-align: center;
+
+  transition:
+    background 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+/* HLAVNÉ TLAČIDLO */
+
+.grant-primary-button {
+  background: #c27c00;
+  color: #ffffff;
+
+  border: 1px solid #c27c00;
+
+  box-shadow:
+    0 6px 16px rgba(194, 124, 0, 0.25);
+}
+
+
+/* VEDĽAJŠIE TLAČIDLO */
+
+.grant-secondary-button {
+  background: #ffffff;
+  color: #5a4214;
+
+  border: 1px solid #ead7ac;
+}
+
+
+/* EFEKTY PRI PREJDENÍ MYŠOU */
+
+@media (hover: hover) {
+
+  .grant-primary-button:hover {
+    background: #a76b00;
+
+    transform: translateY(-2px);
+  }
+
+  .grant-secondary-button:hover {
+    background: #fff3d6;
+
+    transform: translateY(-2px);
+  }
+
+}
+
+
+/* OVLÁDANIE KLÁVESNICOU */
+
+.grant-primary-button:focus-visible,
+.grant-secondary-button:focus-visible {
+  outline: 3px solid #c27c00;
+  outline-offset: 4px;
+}
+
+
+/* =========================================================
+   TABLETY A MOBILY
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .grant-year {
+    gap: 14px;
+
+    margin-top: 24px;
+    margin-bottom: 20px;
+  }
+
+  .grant-year span {
+    font-size: 28px;
+  }
+
+  .grant-card {
+    padding: 24px;
+
+    border-radius: 20px;
+  }
+
+  .grant-logo-box {
+    padding: 24px;
+
+    margin-bottom: 24px;
+
+    border-radius: 16px;
+  }
+
+  .grant-logo {
+    max-width: 300px;
+  }
+
+  .grant-title-row h2 {
+    font-size: 28px !important;
+  }
+
+  .grant-details {
+    padding: 6px 18px;
+  }
+
+  .grant-actions {
+    flex-direction: column;
+  }
+
+  .grant-primary-button,
+  .grant-secondary-button {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   MALÉ MOBILY
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .grant-year span {
+    font-size: 26px;
+  }
+
+  .grant-card {
+    padding: 16px;
+
+    border-radius: 18px;
+  }
+
+  .grant-logo-box {
+    padding: 20px;
+
+    margin-bottom: 20px;
+  }
+
+  .grant-logo {
+    max-width: 240px;
+  }
+
+  .grant-title-row {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 10px;
+  }
+
+  .grant-title-row h2 {
+    font-size: 26px !important;
+  }
+
+  .grant-details {
+    padding: 4px 16px;
+
+    border-radius: 14px;
+  }
+
+  .grant-detail-row {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 6px;
+
+    padding: 14px 0;
+  }
+
+  .grant-detail-row dt {
+    font-size: 14px;
+  }
+
+  .grant-detail-row dd {
+    font-size: 16px;
+  }
+
+  .grant-primary-button,
+  .grant-secondary-button {
+    font-size: 15px;
+
+    padding: 13px 16px;
+  }
+
+}
+
+
+/* =========================================================
+   OBMEDZENIE ANIMÁCIÍ
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .grant-primary-button,
+  .grant-secondary-button {
+    transition: none;
+  }
+
+  .grant-primary-button:hover,
+  .grant-secondary-button:hover {
+    transform: none;
+  }
+
+}

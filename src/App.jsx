@@ -658,6 +658,9 @@ function NaseVcelnicePage() {
         Naše včelnice
       </h1>
 
+<div className="apiary-intro-grid">
+
+  <div className="apiary-intro-text">
 
       {/* ÚVODNÝ TEXT */}
 
@@ -695,6 +698,27 @@ function NaseVcelnicePage() {
         jednotlivých ročných období.
       </p>
 
+  </div>
+
+  {/* HLAVNÁ FOTOGRAFIA VČELNICE */}
+
+  <figure className="apiary-main-photo">
+
+    <img
+      src="/images/vcelnice/nase-vcelnice.webp"
+      alt="Farebné včelie úle na včelnici Apitery"
+      width={1200}
+      height={1600}
+      decoding="async"
+    />
+
+    <figcaption>
+      Pohľad do sveta našich včelníc.
+    </figcaption>
+
+  </figure>
+
+</div>
 
       {/* =================================================
           NAŠE VČELÁRSKE PÔSOBISKÁ
@@ -817,12 +841,19 @@ function NaseVcelnicePage() {
       </section>
 
 
-      {/* =================================================
-          FOTOGALÉRIA VČELNÍC
-          DOPLNÍME PO PRIDANÍ FOTOGRAFIÍ
-          ================================================= */}
+     {/* =================================================
+    FOTOGALÉRIA VČELNÍC
+    ================================================= */}
 
+<div className="apiary-gallery">
 
+  <PhotoGallery
+    folder="/images/vcelnice"
+    count={9}
+    title="Život na našich včelniciach"
+  />
+
+</div>
     </div>
   );
 }

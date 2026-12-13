@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import PhotoGallery from "./PhotoGallery";
 
 /* =========================================================
    VČELY ĽUĎOM – ĎALŠIE VZDELÁVACIE PROJEKTY
@@ -129,6 +130,18 @@ export const dalsieProjekty = [
   },
   {
     path: "/finale-projektu-v-strkovci",
+    mainPhoto: {
+      src: "/images/strkovec/strkovec-spolocna.webp",
+      alt: "Účastníci včelárskeho workshopu v Štrkovci",
+      caption: "Včelársky workshop v Centre sociálnych služieb Šoporňa – Štrkovec, 28. septembra 2026.",
+      width: 1600,
+      height: 900,
+    },
+    gallery: {
+      folder: "/images/strkovec",
+      count: 26,
+      title: "Fotogaléria z podujatia v Štrkovci",
+    },
     title: "Veľké finále projektu Včely ľuďom v Štrkovci",
     date: "28. september 2026",
     place: "Centrum sociálnych služieb Šoporňa – Štrkovec",
@@ -170,7 +183,35 @@ export function VzdelavaciProjektPage({ projekt }) {
           {projekt.date} | {projekt.place}
         </div>
 
-        {/* SEM MÔŽEME NESKÔR PRIDAŤ ÚVODNÚ FOTOGRAFIU. */}
+        {projekt.mainPhoto && (
+          <figure style={{ margin: "12px 0 32px" }}>
+            <img
+              className="project-main-photo"
+              src={projekt.mainPhoto.src}
+              alt={projekt.mainPhoto.alt}
+              width={projekt.mainPhoto.width}
+              height={projekt.mainPhoto.height}
+              decoding="async"
+              style={{
+                display: "block",
+                width: "100%",
+                maxWidth: "100%",
+                height: "auto",
+                borderRadius: "20px",
+                boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
+              }}
+            />
+            <figcaption style={{
+              marginTop: "12px",
+              fontSize: "14px",
+              color: "#8a6a2b",
+              textAlign: "center",
+              fontStyle: "italic",
+            }}>
+              {projekt.mainPhoto.caption}
+            </figcaption>
+          </figure>
+        )}
 
         {projekt.paragraphs.map((paragraph, index) => (
           <p key={index} style={paragraphStyle}>
@@ -183,7 +224,13 @@ export function VzdelavaciProjektPage({ projekt }) {
         </div>
       </article>
 
-      {/* SEM MÔŽEME NESKÔR PRIDAŤ KOMPONENT PhotoGallery. */}
+      {projekt.gallery && (
+        <PhotoGallery
+          folder={projekt.gallery.folder}
+          count={projekt.gallery.count}
+          title={projekt.gallery.title}
+        />
+      )}
 
       <Link to="/vzdelavanie" style={{ ...backLinkStyle, marginTop: "28px" }}>
         ← Späť na všetky vzdelávacie projekty

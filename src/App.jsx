@@ -3375,34 +3375,214 @@ function KontaktSection() {
         }}
       >
         <div>
-          <h2 style={sectionTitle}>Kontakt</h2>
+         {/* =================================================
+    KONTAKTNÉ INFORMÁCIE OZ APITERA
+    ================================================= */}
 
-          <p style={paragraphStyle}>
-            Radi sa s vami spojíme. Doplňte sem svoje reálne kontaktné údaje.
-          </p>
+<h2 style={sectionTitle}>
+  Kontakt
+</h2>
 
-          <div
-            style={{
-              marginTop: "22px",
-              lineHeight: "2",
-              fontSize: "18px",
-            }}
-          >
-            <div>
-              <strong>E-mail:</strong>{" "}
-              info@ozapitera.sk
-            </div>
+<p style={paragraphStyle}>
+  Máte záujem o naše vzdelávacie aktivity,
+  odbornú či partnerskú spoluprácu alebo
+  sa chcete dozvedieť viac o našej činnosti?
+  Radi sa s vami spojíme.
+</p>
 
-            <div>
-              <strong>Telefón:</strong>{" "}
-              +421 xxx xxx xxx
-            </div>
 
-            <div>
-              <strong>Adresa:</strong>{" "}
-              Ulica 123, Mesto
-            </div>
-          </div>
+<div className="contact-info-card">
+
+  {/* NÁZOV ZDRUŽENIA */}
+
+  <div className="contact-organization">
+
+    <h3>
+      Apitera
+    </h3>
+
+    <p>
+      Občianske združenie
+    </p>
+
+  </div>
+
+
+  {/* E-MAIL */}
+
+  <div className="contact-info-row">
+
+    <div className="contact-info-icon">
+
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <rect x="3" y="5" width="18" height="14" rx="3" />
+        <path d="m3 7 9 6 9-6" />
+      </svg>
+
+    </div>
+
+    <div className="contact-info-content">
+
+      <span className="contact-info-label">
+        E-mail
+      </span>
+
+      <a
+        href="mailto:oz.apitera@gmail.com"
+        className="contact-info-link"
+      >
+        oz.apitera@gmail.com
+      </a>
+
+    </div>
+
+  </div>
+
+
+  {/* TELEFÓN */}
+
+  <div className="contact-info-row">
+
+    <div className="contact-info-icon">
+
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2
+          19.8 19.8 0 0 1-8.6-3.1
+          19.5 19.5 0 0 1-6-6
+          19.8 19.8 0 0 1-3.1-8.7
+          A2 2 0 0 1 4.1 2h3
+          a2 2 0 0 1 2 1.7
+          l.7 3.2a2 2 0 0 1-.6 2.1
+          L7.9 10.3a16 16 0 0 0 6 6
+          l1.3-1.3a2 2 0 0 1 2.1-.6
+          l3.2.7a2 2 0 0 1 1.5 1.8Z"
+        />
+      </svg>
+
+    </div>
+
+    <div className="contact-info-content">
+
+      <span className="contact-info-label">
+        Telefón
+      </span>
+
+      <a
+        href="tel:+421917522771"
+        className="contact-info-link"
+      >
+        +421 917 522 771
+      </a>
+
+    </div>
+
+  </div>
+
+
+  {/* SÍDLO ZDRUŽENIA */}
+
+  <div className="contact-info-row">
+
+    <div className="contact-info-icon">
+
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M20 10c0 5-8 11-8 11
+          S4 15 4 10a8 8 0 1 1 16 0Z"
+        />
+        <circle cx="12" cy="10" r="3" />
+      </svg>
+
+    </div>
+
+    <div className="contact-info-content">
+
+      <span className="contact-info-label">
+        Sídlo
+      </span>
+
+      <div className="contact-info-value">
+        Lovčická 527/12
+      </div>
+
+      <div className="contact-info-value">
+        919 27 Brestovany
+      </div>
+
+    </div>
+
+  </div>
+
+
+  {/* IČO */}
+
+  <div className="contact-info-row">
+
+    <div className="contact-info-icon">
+
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <rect x="5" y="3" width="14" height="18" rx="2" />
+        <path d="M9 7h6" />
+        <path d="M9 11h6" />
+        <path d="M9 15h6" />
+      </svg>
+
+    </div>
+
+    <div className="contact-info-content">
+
+      <span className="contact-info-label">
+        IČO
+      </span>
+
+      <div className="contact-info-value">
+        57218595
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
         </div>
 
         <div

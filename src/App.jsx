@@ -1500,7 +1500,7 @@ export default function OZApiteraWebsite() {
                   color: "#c27c00",
                 }}
               >
-                OZ Apitera
+                Apitera
               </div>
 
               <div
@@ -1509,7 +1509,7 @@ export default function OZApiteraWebsite() {
                   color: "#666",
                 }}
               >
-                Občianske združenie pre komunitu, pomoc a rozvoj
+                Včelárstvom spájame ľudí, prírodu a poznanie.
               </div>
             </div>
           </div>
@@ -1941,7 +1941,7 @@ function HeroSection() {
             marginBottom: "18px",
           }}
         >
-          Spájame ľudí pre dobrú vec
+          Včelárstvo s tradíciou, víziou a poslaním
         </div>
 
         <h1
@@ -1952,7 +1952,7 @@ function HeroSection() {
             color: "#1f1f1f",
           }}
         >
-          OZ Apitera
+          Apitera
         </h1>
 
         <p
@@ -1964,10 +1964,13 @@ function HeroSection() {
             maxWidth: "600px",
           }}
         >
-          Občianske združenie Apitera vzniklo z presvedčenia, že včely
-          a včelárstvo majú nezastupiteľný význam pre človeka, prírodu
-          aj rovnováhu v krajine. Zameriavame sa na podporu a rozvoj
-          včelárstva, vzdelávanie a environmentálnu osvetu.
+          Sme občianske združenie, ktoré vyrástlo z viacgeneračnej
+          rodinnej tradície včelárenia. Naše skúsenosti a nadšenie pre
+          svet včiel rozvíjame prostredníctvom včelárskej praxe,
+          vzdelávania, environmentálnej osvety, apiterapie a vedeckej
+          činnosti. Včelárstvo vnímame nielen ako remeslo, ale aj ako
+          príležitosť prinášať nové poznanie, chrániť prírodu a
+          obohacovať život ľudí.
         </p>
 
         <div
@@ -2066,11 +2069,12 @@ function HeroSection() {
               <h3
                 style={{
                   fontSize: "30px",
+                  marginTop: 0,
                   marginBottom: "18px",
                   color: "#9b6300",
                 }}
               >
-                O našom združení
+                Naše poslanie
               </h3>
 
               <p
@@ -2078,11 +2082,27 @@ function HeroSection() {
                   fontSize: "18px",
                   lineHeight: "1.8",
                   color: "#555",
+                  marginBottom: "20px",
                 }}
               >
-                OZ Apitera podporuje komunitné aktivity, spoluprácu,
-                pomoc a rozvoj. Naším cieľom je prepájať ľudí
-                a vytvárať projekty s pozitívnym dopadom.
+                Chceme, aby poznanie sveta včiel bolo dostupné každému.
+                Aby včelárske tradície zostávali živé, vedecké poznatky
+                nachádzali svoje uplatnenie v praxi a ochrana prírody
+                sa stala prirodzenou súčasťou nášho každodenného života.
+              </p>
+
+              <p
+                style={{
+                  fontSize: "18px",
+                  lineHeight: "1.7",
+                  color: "#9b6300",
+                  fontWeight: "bold",
+                  fontStyle: "italic",
+                  marginBottom: 0,
+                }}
+              >
+                To, čo sami poznávame a s nadšením rozvíjame,
+                chceme odovzdávať ďalej.
               </p>
             </div>
           </div>

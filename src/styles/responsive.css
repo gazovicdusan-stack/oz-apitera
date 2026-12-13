@@ -1748,3 +1748,72 @@ span {
   }
 
 }
+
+/* =========================================================
+   APITERA - NAŠE POSLANIE
+   ========================================================= */
+
+.hero-back p {
+  overflow-wrap: break-word;
+}
+
+.hero-back > div {
+  max-width: 100%;
+}
+
+.brand-area > div {
+  min-width: 0;
+}
+
+.header-logo {
+  flex-shrink: 0;
+}
+
+
+/* TABLETY A MOBILY */
+
+@media (max-width: 900px) {
+
+  .hero-flip-inner {
+    height: 400px !important;
+  }
+
+  .hero-back {
+    padding: 20px !important;
+    overflow-y: auto;
+  }
+
+  .hero-back h3 {
+    font-size: 26px !important;
+  }
+
+  .hero-back p {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+  }
+}
+
+
+/* MALÉ MOBILY */
+
+@media (max-width: 480px) {
+
+  .hero-flip-inner {
+    height: 400px !important;
+  }
+
+  .hero-back {
+    padding: 14px !important;
+    align-items: flex-start !important;
+  }
+
+  .hero-back h3 {
+    font-size: 24px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .hero-back p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+}

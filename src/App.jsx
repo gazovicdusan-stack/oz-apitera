@@ -1797,7 +1797,42 @@ function SvetovyDenVcielTrnavaPage() {
         </div>
 
 
-        {/* ÚVODNÁ FOTOGRAFIA - DOPLNÍME NESKÔR */}
+        {/* SPOLOČNÁ ÚVODNÁ FOTOGRAFIA */}
+
+<figure
+  style={{
+    margin: "0 0 32px",
+  }}
+>
+  <img
+    className="project-main-photo"
+    src="/images/trnava-sos/trnava-sos-spolocna.webp"
+    alt="Spoločná fotografia účastníkov Svetového dňa včiel v Trnave"
+    width={1600}
+    height={900}
+    decoding="async"
+    style={{
+      display: "block",
+      width: "100%",
+      height: "auto",
+      borderRadius: "20px",
+      boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
+    }}
+  />
+
+  <figcaption
+    style={{
+      marginTop: "12px",
+      fontSize: "14px",
+      color: "#8a6a2b",
+      textAlign: "center",
+      fontStyle: "italic",
+    }}
+  >
+    Svetový deň včiel so stredoškolákmi v Trnave
+    – 20. mája 2026.
+  </figcaption>
+</figure>
 
 
         {/* TEXT ČLÁNKU */}
@@ -1871,7 +1906,13 @@ function SvetovyDenVcielTrnavaPage() {
       </article>
 
 
-      {/* FOTOGALÉRIA - DOPLNÍME NESKÔR */}
+      {/* FOTOGALÉRIA Z PODUJATIA */}
+
+<PhotoGallery
+  folder="/images/trnava-sos"
+  count={48}
+  title="Fotogaléria zo Svetového dňa včiel v Trnave"
+/>
 
 
     </div>

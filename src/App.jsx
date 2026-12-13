@@ -87,7 +87,7 @@ function OApiterePage() {
   return (
     <div className="page-mobile-wrap" style={pageWrapStyle}>
 
-      <h1 style={pageTitleStyle}>
+      <h1 style={pageTitleStyle}>;
         O Apitere
       </h1>
 
@@ -1910,7 +1910,7 @@ function SvetovyDenVcielTrnavaPage() {
 
 <PhotoGallery
   folder="/images/trnava-sos"
-  count={48}
+  count={47}
   title="Fotogaléria zo Svetového dňa včiel v Trnave"
 />
 

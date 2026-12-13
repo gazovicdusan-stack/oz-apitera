@@ -2840,6 +2840,52 @@ function HeroSection() {
    ========================================================= */
 
 function AktualitySection() {
+
+  const aktuality = [
+    {
+      label: "Projektové aktivity",
+
+      title:
+        "Úspešné zavŕšenie projektu Včely ľuďom",
+
+      description:
+        "Od apríla do septembra 2026 sme zrealizovali 12 včelárskych workshopov, ktorými sme prekročili pôvodne plánovaný rozsah projektu. Vďaka podpore Nadácie VÚB sme priniesli svet včiel medzi rôzne generácie a prepojili vzdelávanie s praktickou podporou biodiverzity.",
+
+      link: "/vzdelavanie",
+
+      buttonText: "Spoznajte náš projekt",
+    },
+
+    {
+      label: "Vzdelávanie",
+
+      title:
+        "Veľké finále projektu Včely ľuďom v Štrkovci",
+
+      description:
+        "Našu niekoľkomesačnú vzdelávaciu cestu sme zavŕšili medzi prijímateľmi sociálnych služieb v Štrkovci. Výnimočné stretnutie nám opäť pripomenulo, že poznávanie prírody dokáže spájať ľudí bez ohľadu na ich vek či životné okolnosti.",
+
+      link: "/finale-projektu-v-strkovci",
+
+      buttonText: "Prečítať článok",
+    },
+
+    {
+      label: "Veda a výskum",
+
+      title:
+        "Apiterapia v kontexte rekreačného cestovného ruchu",
+
+      description:
+        "Naše odborné záujmy pretavujeme aj do vedeckej publikačnej činnosti. Predstavujeme vedecký článok venovaný apiterapii ako inovatívnemu prvku rozvoja rekreačného cestovného ruchu.",
+
+      link: "/veda-a-vyskum",
+
+      buttonText: "Viac o vedeckej publikácii",
+    },
+  ];
+
+
   return (
     <section
       id="aktivity"
@@ -2850,103 +2896,125 @@ function AktualitySection() {
         scrollMarginTop: "170px",
       }}
     >
+
       <div style={containerStyle}>
-        <h2 style={sectionTitle}>Aktuality</h2>
+
+        {/* NADPIS SEKCIE */}
+
+        <h2 style={sectionTitle}>
+          Aktuality
+        </h2>
+
+
+        {/* ÚVODNÝ TEXT */}
 
         <p
           style={{
-            fontSize: "18px",
-            lineHeight: "1.8",
-            color: "#555",
-            marginBottom: "28px",
-            maxWidth: "850px",
+            ...paragraphStyle,
+            marginBottom: "32px",
           }}
         >
-          Sledujte najnovšie informácie o našich aktivitách, pripravovaných
-          podujatiach, vzdelávacích stretnutiach a komunitných projektoch.
+          Čo je nové v Apitere? Prinášame vám
+          najnovšie informácie o našich aktivitách,
+          projektoch, odborných výstupoch
+          a pripravovaných iniciatívach.
         </p>
 
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
-            gap: "20px",
-          }}
-        >
-          <AktualitaCard
-            label="Novinka"
-            title="Pripravujeme nové podujatia"
-          >
-            Už čoskoro zverejníme termíny pripravovaných stretnutí,
-            workshopov a komunitných aktivít.
-          </AktualitaCard>
 
-          <AktualitaCard
-            label="Oznámenie"
-            title="Rozširujeme spoluprácu"
-          >
-            Postupne prepájame partnerov, dobrovoľníkov a podporovateľov,
-            ktorí chcú pomôcť našim aktivitám rásť.
-          </AktualitaCard>
+        {/* MRIEŽKA AKTUALÍT */}
 
-          <AktualitaCard
-            label="Informácia"
-            title="Pracujeme na nových projektoch"
-          >
-            Našim cieľom je prinášať zmysluplné iniciatívy v oblasti osvety,
-            komunity a podpory včelárstva.
-          </AktualitaCard>
+        <div className="aktuality-grid">
+
+          {aktuality.map((aktualita) => (
+
+            <AktualitaCard
+              key={aktualita.link}
+              label={aktualita.label}
+              title={aktualita.title}
+              link={aktualita.link}
+              buttonText={aktualita.buttonText}
+            >
+
+              {aktualita.description}
+
+            </AktualitaCard>
+
+          ))}
+
         </div>
+
       </div>
+
     </section>
   );
 }
 
-function AktualitaCard({ label, title, children }) {
+
+/* =========================================================
+   UNIVERZÁLNA KARTA AKTUALITY
+   ========================================================= */
+
+function AktualitaCard({
+  label,
+  title,
+  children,
+  link,
+  buttonText,
+}) {
+
   return (
-    <div
-      className="aktualita-card"
-      style={{
-        background: "#fff",
-        borderRadius: "22px",
-        padding: "24px",
-        border: "1px solid #f1ead8",
-        boxShadow: "0 8px 24px rgba(0,0,0,0.06)",
-      }}
+    <Link
+      to={link}
+      className="aktualita-card aktualita-link-card"
     >
-      <div
-        style={{
-          fontSize: "14px",
-          fontWeight: "bold",
-          color: "#c27c00",
-          marginBottom: "10px",
-        }}
-      >
+
+      {/* KATEGÓRIA AKTUALITY */}
+
+      <div className="aktualita-label">
+
         {label}
+
       </div>
 
-      <h3
-        style={{
-          fontSize: "24px",
-          marginTop: 0,
-          marginBottom: "12px",
-          color: "#1f1f1f",
-        }}
-      >
+
+      {/* NADPIS AKTUALITY */}
+
+      <h3 className="aktualita-title">
+
         {title}
+
       </h3>
 
-      <p
-        style={{
-          fontSize: "16px",
-          lineHeight: "1.7",
-          color: "#555",
-          margin: 0,
-        }}
-      >
+
+      {/* TEXT AKTUALITY */}
+
+      <p className="aktualita-description">
+
         {children}
+
       </p>
-    </div>
+
+
+      {/* SPODNÁ ČASŤ KARTY */}
+
+      <div className="aktualita-card-footer">
+
+        <span className="aktualita-read-more">
+
+          {buttonText}
+
+          <span
+            className="aktualita-arrow"
+            aria-hidden="true"
+          >
+            →
+          </span>
+
+        </span>
+
+      </div>
+
+    </Link>
   );
 }
 

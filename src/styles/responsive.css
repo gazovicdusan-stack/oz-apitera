@@ -2613,3 +2613,301 @@ span {
   }
 
 }
+
+/* =========================================================
+   OZ APITERA - AKTUALITY
+   ========================================================= */
+
+
+/* MRIEŽKA AKTUALÍT */
+
+.aktuality-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 24px;
+
+  align-items: stretch;
+}
+
+
+/* KLIKATEĽNÁ KARTA AKTUALITY */
+
+.aktualita-link-card {
+  display: flex;
+
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  padding: 28px;
+
+  border: 1px solid #eadfc9;
+  border-radius: 22px;
+
+  color: #222;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 8px 24px rgba(138, 99, 20, 0.07);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* KATEGÓRIA AKTUALITY */
+
+.aktualita-label {
+  font-size: 14px;
+
+  font-weight: bold;
+
+  color: #9b6300;
+
+  margin-bottom: 14px;
+}
+
+
+/* NADPIS AKTUALITY */
+
+.aktualita-title {
+  font-size: 24px;
+
+  line-height: 1.35;
+
+  color: #1f1f1f;
+
+  margin: 0 0 18px;
+}
+
+
+/* TEXT AKTUALITY */
+
+.aktualita-description {
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  color: #555;
+
+  margin: 0 0 24px;
+
+  text-align: left;
+}
+
+
+/* SPODNÁ ČASŤ KARTY */
+
+.aktualita-card-footer {
+  margin-top: auto;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #eee5d4;
+}
+
+
+/* ODKAZ NA CELÝ ČLÁNOK */
+
+.aktualita-read-more {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  color: #9b6300;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  line-height: 1.5;
+}
+
+
+/* ŠÍPKA ODKAZU */
+
+.aktualita-arrow {
+  font-size: 22px;
+
+  flex-shrink: 0;
+
+  transition: transform 0.25s ease;
+}
+
+
+/* EFEKT PRI PREJDENÍ MYŠOU */
+
+@media (hover: hover) {
+
+  .aktualita-link-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #d9b66d;
+
+    box-shadow:
+      0 16px 34px rgba(138, 99, 20, 0.15);
+  }
+
+  .aktualita-link-card:hover .aktualita-arrow {
+    transform: translateX(4px);
+  }
+
+  .aktualita-link-card:hover .aktualita-read-more {
+    color: #805000;
+  }
+
+}
+
+
+/* OVLÁDANIE KLÁVESNICOU */
+
+.aktualita-link-card:focus-visible {
+  outline: 3px solid #c27c00;
+
+  outline-offset: 4px;
+}
+
+
+/* =========================================================
+   TABLETY
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+  .aktuality-grid {
+    gap: 18px;
+  }
+
+  .aktualita-link-card {
+    padding: 24px;
+  }
+
+  .aktualita-title {
+    font-size: 22px;
+  }
+
+}
+
+
+/* =========================================================
+   MENŠIE TABLETY
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .aktuality-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .aktualita-link-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+
+    width: calc(50% - 9px);
+
+    justify-self: center;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILY
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .aktuality-grid {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 18px;
+  }
+
+  .aktualita-link-card:last-child:nth-child(odd) {
+    grid-column: auto;
+
+    width: 100%;
+  }
+
+  .aktualita-link-card {
+    padding: 24px !important;
+
+    border-radius: 18px !important;
+  }
+
+  .aktualita-title {
+    font-size: 22px !important;
+
+    line-height: 1.35 !important;
+  }
+
+  .aktualita-description {
+    font-size: 15px !important;
+
+    line-height: 1.8 !important;
+  }
+
+  .aktualita-card-footer {
+    padding-top: 16px;
+  }
+
+}
+
+
+/* =========================================================
+   MALÉ MOBILY
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .aktualita-link-card {
+    padding: 20px !important;
+  }
+
+  .aktualita-label {
+    font-size: 13px;
+  }
+
+  .aktualita-title {
+    font-size: 21px !important;
+  }
+
+  .aktualita-read-more {
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   OBMEDZENIE ANIMÁCIÍ
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .aktualita-link-card,
+  .aktualita-arrow {
+    transition: none;
+  }
+
+  .aktualita-link-card:hover,
+  .aktualita-link-card:hover .aktualita-arrow {
+    transform: none;
+  }
+
+}

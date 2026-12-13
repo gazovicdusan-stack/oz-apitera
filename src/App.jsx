@@ -1137,11 +1137,45 @@ function VedaVyskumPage() {
     <div className="page-mobile-wrap" style={pageWrapStyle}>
       <h1 style={pageTitleStyle}>Veda a výskum</h1>
 
-      <p style={paragraphStyle}>
-        V tejto sekcii nájdete odborné výstupy, vedecké články a výskumné
-        témy, ktoré súvisia s apiterapiou, včelárstvom, zdravím, prírodou
-        a rekreačným cestovným ruchom.
-      </p>
+      {/* =====================================================
+    ÚVOD DO SEKCIE VEDA A VÝSKUM
+    ===================================================== */}
+
+<p style={paragraphStyle}>
+  Naše odborné záujmy a praktické skúsenosti chceme
+  rozvíjať aj na akademickej úrovni a pretavovať ich
+  do vedeckých a odborných výstupov. Venujeme sa témam,
+  ktoré nás prirodzene sprevádzajú v našej činnosti,
+  pričom hľadáme nové možnosti ich skúmania
+  a interdisciplinárneho prepojenia.
+</p>
+
+<p style={paragraphStyle}>
+  Prostredníctvom vedeckej a publikačnej činnosti
+  chceme prispievať k rozširovaniu poznatkov v oblasti
+  včelárstva, apiterapie a súvisiacich vedných disciplín,
+  otvárať nové výskumné otázky a prinášať podnety
+  pre odbornú diskusiu.
+</p>
+
+<p style={paragraphStyle}>
+  V tejto sekcii postupne predstavujeme naše vedecké
+  publikácie, odborné výstupy a výskumné aktivity.
+</p>
+
+
+{/* NADPIS VEDECKÝCH PUBLIKÁCIÍ */}
+
+<h2
+  style={{
+    fontSize: "36px",
+    color: "#1f1f1f",
+    marginTop: "50px",
+    marginBottom: "24px",
+  }}
+>
+  Vedecké publikácie
+</h2>
 
       <div
         className="article-card"

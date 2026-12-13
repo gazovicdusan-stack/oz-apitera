@@ -81,11 +81,6 @@ export default function PhotoGallery({
       <div className="gallery-heading">
         <h2>{title}</h2>
 
-        <p>
-          Prezrite si fotografie zachytávajúce priebeh podujatia,
-          spoločné aktivity a nezabudnuteľné okamihy.
-        </p>
-
         <span className="gallery-count">
           {photos.length} fotografií
         </span>

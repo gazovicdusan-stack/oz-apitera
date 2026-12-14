@@ -832,6 +832,29 @@ function NaseVcelnicePage() {
             nie presné umiestnenie jednotlivých včelníc.
           </p>
 
+          <p
+  style={{
+    fontSize: "13px",
+    lineHeight: "1.6",
+    color: "#777",
+    marginTop: "10px",
+  }}
+>
+  Mapa využíva externú službu OpenStreetMap.
+  Pri jej načítaní sa poskytovateľovi odovzdáva
+  IP adresa a technické údaje prehliadača.
+  Viac informácií nájdete v časti{" "}
+  <Link
+    to="/ochrana-osobnych-udajov"
+    style={{
+      color: "#9b6300",
+      fontWeight: "600",
+    }}
+  >
+    Ochrana osobných údajov
+  </Link>.
+</p>
+
           <a
             href="https://www.openstreetmap.org/#map=14/48.3761/17.6835"
             target="_blank"

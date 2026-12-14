@@ -170,6 +170,28 @@ export default function SEO() {
 
     document.title = page.title;
 
+    /* KANONICKA URL ADRESA */
+
+const canonicalUrl = `https://www.apitera.sk${path}`;
+
+let canonical = document.head.querySelector(
+  'link[rel="canonical"]'
+);
+
+if (knownPage) {
+  if (!canonical) {
+    canonical = document.createElement("link");
+    canonical.setAttribute("rel", "canonical");
+    document.head.appendChild(canonical);
+  }
+
+  canonical.setAttribute("href", canonicalUrl);
+
+  setMeta("property", "og:url", canonicalUrl);
+} else {
+  canonical?.remove();
+}
+
     setMeta("name", "description", page.description);
 
     setMeta(

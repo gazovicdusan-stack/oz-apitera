@@ -2300,7 +2300,7 @@ export default function OZApiteraWebsite() {
           >
             <img
               className="header-logo"
-              src="/logo.jpg"
+              src="/logo.webp"
               alt="Logo OZ Apitera"
               style={{
                 width: "120px",
@@ -2878,7 +2878,7 @@ function HeroSection() {
             }}
           >
             <img
-              src="/logo.jpg"
+              src="/logo.webp"
               alt="Logo Apitera"
               style={{
                 width: "100%",

@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://oz-apitera.vercel.app/sitemap.xml

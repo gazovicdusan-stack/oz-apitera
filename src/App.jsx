@@ -4,7 +4,7 @@ import {
   useEffect,
   useRef,
 } from "react";
-
+import SEO from "./components/SEO";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import PhotoGallery from "./components/PhotoGallery";
@@ -2605,6 +2605,8 @@ export default function OZApiteraWebsite() {
       {/* =====================================================
           ROUTES - PODSTRÁNKY
           ===================================================== */}
+
+<SEO />
 
       <Routes>
 

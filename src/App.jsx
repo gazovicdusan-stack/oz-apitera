@@ -15,6 +15,11 @@ import {
 } from "./components/VzdelavacieProjekty";
 
 import {
+  GDPRPage,
+  CookiesPage,
+} from "./components/LegalPages";
+
+import {
   Routes,
   Route,
   Link,
@@ -2579,6 +2584,17 @@ export default function OZApiteraWebsite() {
           ===================================================== */}
 
       <Routes>
+
+        <Route
+         path="/ochrana-osobnych-udajov"
+         element={<GDPRPage />}
+        />
+
+        <Route
+          path="/cookies"
+          element={<CookiesPage />}
+        />
+
         <Route path="/" element={<HomePage />} />
 
         <Route path="/o-nas" element={<OnasPage />} />
@@ -2686,6 +2702,18 @@ export default function OZApiteraWebsite() {
             </svg>
           </a>
         </div>
+
+          <div className="footer-legal-links">
+  <Link to="/ochrana-osobnych-udajov">
+    Ochrana osobných údajov
+  </Link>
+
+  <span aria-hidden="true">|</span>
+
+  <Link to="/cookies">
+    Informácie o cookies
+  </Link>
+</div>
 
         <div>
           © {new Date().getFullYear()} OZ Apitera.

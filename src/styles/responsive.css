@@ -3929,3 +3929,169 @@ span {
   }
 
 }
+
+/* =========================================================
+   OZ APITERA - GDPR A COOKIES
+   ========================================================= */
+
+.legal-page {
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
+  padding: 70px 24px;
+
+  box-sizing: border-box;
+}
+
+.legal-page h1 {
+  font-size: 46px;
+  line-height: 1.2;
+  color: #1f1f1f;
+  margin: 0 0 30px;
+}
+
+.legal-page p,
+.legal-page li {
+  font-size: 17px;
+  line-height: 1.85;
+  color: #555;
+}
+
+.legal-section {
+  margin-top: 24px;
+  padding: 28px;
+
+  background: #fffaf0;
+
+  border: 1px solid #ead7ac;
+  border-radius: 20px;
+
+  box-sizing: border-box;
+}
+
+.legal-section h2 {
+  font-size: 26px;
+  line-height: 1.4;
+
+  color: #9b6300;
+
+  margin: 0 0 20px;
+}
+
+.legal-section h3 {
+  font-size: 20px;
+
+  color: #5a4214;
+
+  margin-top: 26px;
+}
+
+.legal-section ul {
+  padding-left: 24px;
+}
+
+.legal-section li {
+  margin-bottom: 10px;
+}
+
+.legal-page a {
+  color: #9b6300;
+  font-weight: 600;
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  overflow-wrap: anywhere;
+}
+
+.legal-footer {
+  margin-top: 36px;
+  padding-top: 24px;
+
+  border-top: 1px solid #ead7ac;
+}
+
+
+/* ODKAZY V PÄTIČKE */
+
+.footer-legal-links {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin: 18px 0;
+}
+
+.footer-legal-links a {
+  color: #9b6300;
+
+  font-size: 14px;
+
+  text-decoration: none;
+}
+
+.footer-legal-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-legal-links span {
+  color: #bbb;
+}
+
+.legal-page a:focus-visible,
+.footer-legal-links a:focus-visible {
+  outline: 2px solid #c27c00;
+  outline-offset: 4px;
+}
+
+
+/* MOBILNÉ ZOBRAZENIE */
+
+@media (max-width: 768px) {
+
+  .legal-page {
+    padding: 40px 16px;
+  }
+
+  .legal-page h1 {
+    font-size: 32px !important;
+  }
+
+  .legal-section {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .legal-section h2 {
+    font-size: 23px !important;
+  }
+
+  .legal-page p,
+  .legal-page li {
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .legal-section {
+    padding: 16px;
+  }
+
+  .footer-legal-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-legal-links span {
+    display: none;
+  }
+
+}

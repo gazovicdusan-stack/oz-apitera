@@ -82,6 +82,21 @@ export const dalsieProjekty = [
     date: "23. september 2026",
     place: "Základná škola na Vančurovej ulici, Trnava",
     description: "Biológia včely medonosnej, mikroskopické pozorovania a zážitkové vzdelávanie žiakov druhého stupňa.",
+
+    mainPhoto: {
+  src: "/images/vancurova/foto-11.webp",
+  alt: "Vzdelávacie podujatie Apitery na ZŠ Vančurova v Trnave",
+  width: 1600,
+  height: 900,
+  caption: "Vzdelávacie podujatie na Vančurovej v Trnave – 23. septembra 2026",
+},
+
+gallery: {
+  folder: "/images/vancurova",
+  count: 12,
+  title: "Fotogaléria z Vančurovej v Trnave",
+},
+
     paragraphs: [
       `Po letných prázdninách sme sa s projektom Včely ľuďom opäť vrátili do školských lavíc. Našou septembrovou zastávkou bola základná škola na Vančurovej ulici v Trnave, kde sme so žiakmi druhého stupňa zažili deň plný vedeckých objavov, nových poznatkov a dobrej nálady. Ako funguje včelie telo? Prečo dokáže včelstvo fungovať ako jeden dokonale koordinovaný celok? A čo všetko sa skrýva za vznikom obyčajného pohárika medu? Aj na tieto otázky sme spoločne hľadali odpovede.`,
       `Vzhľadom na vek žiakov sme sa tentokrát ponorili hlbšie do biológie včely medonosnej. Venovali sme sa jej morfológii a anatómii, zmyslovému vnímaniu, spôsobom komunikácie, organizácii včelstva a významu opeľovačov pre fungovanie ekosystémov. Priblížili sme si tiež jednotlivé včelie produkty, ich vznik, vlastnosti a využitie.`,

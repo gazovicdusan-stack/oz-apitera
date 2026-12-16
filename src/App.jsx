@@ -2622,7 +2622,10 @@ export default function OZApiteraWebsite() {
 
         <Route path="/" element={<HomePage />} />
 
-        <Route path="/o-nas" element={<OnasPage />} />
+        <Route
+  path="/o-nas"
+  element={<Navigate to="/o-apitere" replace />}
+/>
 
         <Route path="/o-apitere" element={<OApiterePage />} />
 
@@ -2824,9 +2827,9 @@ function HeroSection() {
             flexWrap: "wrap",
           }}
         >
-          <Link to="/o-nas" style={primaryButton}>
-            Zistiť viac
-          </Link>
+          <Link to="/o-apitere" style={primaryButton}>
+  Zistiť viac
+</Link>
 
           <a href="/#kontakt" style={secondaryButton}>
             Kontaktovať nás

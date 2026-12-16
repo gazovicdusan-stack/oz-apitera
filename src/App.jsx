@@ -2210,24 +2210,33 @@ export default function OZApiteraWebsite() {
   const navigate = useNavigate();
   const location = useLocation();
 
-    /* AUTOMATICKÉ POSUNUTIE NA ZAČIATOK STRÁNKY */
+   
 
-  useLayoutEffect(() => {
-    if (!location.hash) {
+  /* AUTOMATICKÉ POSUNUTIE NA SEKCIE A ZAČIATOK STRÁNKY */
+
+useLayoutEffect(() => {
+  const frame = window.requestAnimationFrame(() => {
+    if (location.hash) {
+      const sectionId = location.hash.slice(1);
+      const section = document.getElementById(sectionId);
+
+      if (section) {
+        section.scrollIntoView({
+          behavior: "instant",
+          block: "start",
+        });
+      }
+    } else {
       window.scrollTo({
         top: 0,
         left: 0,
         behavior: "instant",
       });
     }
-  }, [location.pathname, location.hash]);
+  });
 
-  const [showAboutMenu, setShowAboutMenu] = useState(false);
-  const [showActivitiesMenu, setShowActivitiesMenu] = useState(false);
-
-  const [showMobileMenu, setShowMobileMenu] = useState(false);
-  const [showMobileAbout, setShowMobileAbout] = useState(false);
-  const [showMobileActivities, setShowMobileActivities] = useState(false);
+  return () => window.cancelAnimationFrame(frame);
+}, [location.pathname, location.hash, location.key]);
 
   /* ZATVORENIE MOBILNÉHO MENU */
 
@@ -2239,55 +2248,43 @@ export default function OZApiteraWebsite() {
 
   /* DOMOV */
 
-  const goHome = (e) => {
-    e.preventDefault();
+const goHome = (e) => {
+  e.preventDefault();
 
-    if (location.pathname !== "/") {
-      navigate("/");
-
-      setTimeout(() => {
-        window.scrollTo({
-          top: 0,
-          behavior: "smooth",
-        });
-      }, 80);
-    } else {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth",
-      });
-    }
-  };
+  if (location.pathname !== "/" || location.hash) {
+    navigate("/");
+  } else {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "smooth",
+    });
+  }
+};
 
   /* PRESUN NA SEKCIU */
 
-  const goToSection = (sectionId) => (e) => {
-    e.preventDefault();
+const goToSection = (sectionId) => (e) => {
+  e.preventDefault();
 
-    if (location.pathname !== "/") {
-      navigate("/");
+  const hash = `#${sectionId}`;
 
-      setTimeout(() => {
-        const el = document.getElementById(sectionId);
+  if (location.pathname !== "/" || location.hash !== hash) {
+    navigate({
+      pathname: "/",
+      hash: hash,
+    });
+  } else {
+    const section = document.getElementById(sectionId);
 
-        if (el) {
-          el.scrollIntoView({
-            behavior: "smooth",
-            block: "start",
-          });
-        }
-      }, 150);
-    } else {
-      const el = document.getElementById(sectionId);
-
-      if (el) {
-        el.scrollIntoView({
-          behavior: "smooth",
-          block: "start",
-        });
-      }
+    if (section) {
+      section.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
     }
-  };
+  }
+};
 
   return (
     <div

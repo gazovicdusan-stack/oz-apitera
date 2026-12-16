@@ -13,6 +13,23 @@ export const dalsieProjekty = [
     date: "22. jún 2026",
     place: "Súkromná základná škola EUREKA, Modra",
     description: "Dva vzdelávacie programy prispôsobené žiakom prvého a druhého stupňa základnej školy.",
+
+
+mainPhoto: {
+  src: "/images/modra/modra-hlavna.webp",
+  alt: "Spoločná fotografia účastníkov včelárskeho workshopu v škole EUREKA v Modre",
+  width: 1600,
+  height: 900,
+  caption: "Celá škola objavovala svet včiel v Modre – 22. júna 2026",
+},
+
+gallery: {
+  folder: "/images/modra",
+  count: 22,
+  title: "Fotogaléria zo základnej školy EUREKA v Modre",
+},
+
+
     paragraphs: [
       `S projektom Včely ľuďom sme zavítali do súkromnej základnej školy EUREKA v Modre, kde sme do našich vzdelávacích aktivít zapojili žiakov celej školy. Keďže sa workshopov zúčastnili žiaci prvého aj druhého stupňa, pripravili sme dva obsahovo a metodicky odlišné vzdelávacie programy prispôsobené ich veku a vedomostiam.`,
       `Mladší žiaci objavovali svet včiel prostredníctvom didaktických hier, pohybových aktivít a názorných ukážok. Spoločne sme si vyskúšali, ako prebieha opeľovanie rastlín, naučili sme sa komunikovať pomocou včelích tancov a zisťovali sme, ako včely vidia, žijú a bránia svoje včelstvo.`,

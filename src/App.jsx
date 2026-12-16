@@ -2210,33 +2210,39 @@ export default function OZApiteraWebsite() {
   const navigate = useNavigate();
   const location = useLocation();
 
-   
+  /* STAVY NAVIGAČNÉHO MENU */
 
-  /* AUTOMATICKÉ POSUNUTIE NA SEKCIE A ZAČIATOK STRÁNKY */
+  const [showAboutMenu, setShowAboutMenu] = useState(false);
+  const [showActivitiesMenu, setShowActivitiesMenu] = useState(false);
+  const [showMobileMenu, setShowMobileMenu] = useState(false);
+  const [showMobileAbout, setShowMobileAbout] = useState(false);
+  const [showMobileActivities, setShowMobileActivities] = useState(false);
 
-useLayoutEffect(() => {
-  const frame = window.requestAnimationFrame(() => {
-    if (location.hash) {
-      const sectionId = location.hash.slice(1);
-      const section = document.getElementById(sectionId);
+  /* AUTOMATICKÉ POSUNUTIE STRÁNKY */
 
-      if (section) {
-        section.scrollIntoView({
+  useLayoutEffect(() => {
+    const frame = window.requestAnimationFrame(() => {
+      if (location.hash) {
+        const sectionId = location.hash.slice(1);
+        const section = document.getElementById(sectionId);
+
+        if (section) {
+          section.scrollIntoView({
+            behavior: "instant",
+            block: "start",
+          });
+        }
+      } else {
+        window.scrollTo({
+          top: 0,
+          left: 0,
           behavior: "instant",
-          block: "start",
         });
       }
-    } else {
-      window.scrollTo({
-        top: 0,
-        left: 0,
-        behavior: "instant",
-      });
-    }
-  });
+    });
 
-  return () => window.cancelAnimationFrame(frame);
-}, [location.pathname, location.hash, location.key]);
+    return () => window.cancelAnimationFrame(frame);
+  }, [location.pathname, location.hash, location.key]);
 
   /* ZATVORENIE MOBILNÉHO MENU */
 
@@ -2248,43 +2254,46 @@ useLayoutEffect(() => {
 
   /* DOMOV */
 
-const goHome = (e) => {
-  e.preventDefault();
+  const goHome = (e) => {
+    e.preventDefault();
 
-  if (location.pathname !== "/" || location.hash) {
-    navigate("/");
-  } else {
-    window.scrollTo({
-      top: 0,
-      left: 0,
-      behavior: "smooth",
-    });
-  }
-};
+    if (location.pathname !== "/" || location.hash) {
+      navigate("/");
+    } else {
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: "smooth",
+      });
+    }
+  };
 
   /* PRESUN NA SEKCIU */
 
-const goToSection = (sectionId) => (e) => {
-  e.preventDefault();
+  const goToSection = (sectionId) => (e) => {
+    e.preventDefault();
 
-  const hash = `#${sectionId}`;
+    const hash = `#${sectionId}`;
 
-  if (location.pathname !== "/" || location.hash !== hash) {
-    navigate({
-      pathname: "/",
-      hash: hash,
-    });
-  } else {
-    const section = document.getElementById(sectionId);
-
-    if (section) {
-      section.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
+    if (
+      location.pathname !== "/" ||
+      location.hash !== hash
+    ) {
+      navigate({
+        pathname: "/",
+        hash: hash,
       });
+    } else {
+      const section = document.getElementById(sectionId);
+
+      if (section) {
+        section.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      }
     }
-  }
-};
+  };
 
   return (
     <div

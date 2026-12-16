@@ -25,6 +25,7 @@ import {
   Link,
   useNavigate,
   useLocation,
+  Navigate,
 } from "react-router";
 
 /* =========================================================
@@ -92,7 +93,7 @@ function OApiterePage() {
   return (
     <div className="page-mobile-wrap" style={pageWrapStyle}>
 
-      <h1 style={pageTitleStyle}>;
+      <h1 style={pageTitleStyle}>
         O Apitere
       </h1>
 

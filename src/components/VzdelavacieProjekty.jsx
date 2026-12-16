@@ -135,6 +135,21 @@ gallery: {
     date: "16. júl 2026",
     place: "Stredisko Evanjelickej diakonie Trnava",
     description: "Osobné stretnutie so seniormi, poznávanie sveta včiel a spoločná výroba voskových sviečok.",
+
+    mainPhoto: {
+  src: "/images/diakonia/diakonia-hlavna.webp",
+  alt: "Spoločná výroba sviečok so seniormi v Stredisku Evanjelickej diakonie",
+  width: 1200,
+  height: 1600,
+  caption: "Láska k prírode nepozná vek – 16. júla 2026",
+},
+
+gallery: {
+  folder: "/images/diakonia",
+  count: 49,
+  title: "Fotogaléria zo Strediska Evanjelickej diakonie v Trnave",
+},
+
     paragraphs: [
       `Na objavovanie nových vecí nikdy nie je neskoro. O tom sme sa opäť presvedčili počas júlového workshopu v zariadení pre seniorov Strediska Evanjelickej diakonie v Trnave, kde nás privítalo krásne prostredie historickej budovy a mimoriadne príjemná rodinná atmosféra. Po sérii vzdelávacích aktivít pre deti a mládež sme tentokrát svet včiel priblížili staršej generácii. Menšia skupina účastníkov nám umožnila vytvoriť osobnejšie prostredie, venovať viac priestoru individuálnemu prístupu, spoločným rozhovorom a objavovaniu vlastným tempom.`,
       `Prostredníctvom názorných ukážok a prezentácie prispôsobenej cieľovej skupine sme spoločne spoznávali fascinujúci život včelieho spoločenstva, jedinečné schopnosti včiel, ich spôsob komunikácie a nenahraditeľnú úlohu opeľovačov v prírode. Venovali sme sa aj včelárstvu, včelím produktom a ich využitiu v každodennom živote. Ani pri tomto stretnutí nechýbalo praktické objavovanie. Účastníci mali možnosť pozorovať detaily včelieho tela pod stereomikroskopom, preskúmať anatomický 3D model včely, sledovať život včelstva v prezentačnom úli a oboznámiť sa so skutočnými včelárskymi pomôckami.`,

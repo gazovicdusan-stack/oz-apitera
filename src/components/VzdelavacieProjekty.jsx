@@ -72,6 +72,23 @@ gallery: {
     date: "9. júl 2026",
     place: "Knižnica Juraja Fándlyho v Trnave",
     description: "Letný workshop pre deti a rodiny v záhradnej čitárni, na ktorom sa stretlo viac ako 70 účastníkov.",
+
+
+mainPhoto: {
+  src: "/images/kniznica/kniznica-hlavna.webp",
+  alt: "Zážitkové včelárske vzdelávanie v záhrade Knižnice Juraja Fándlyho v Trnave",
+  width: 1600,
+  height: 900,
+  caption: "Keď knižničná záhrada v Trnave ožila svetom včiel – 9. júla 2026",
+},
+
+gallery: {
+  folder: "/images/kniznica",
+  count: 16,
+  title: "Fotogaléria z Knižnice Juraja Fándlyho v Trnave",
+},
+
+
     paragraphs: [
       `Kto povedal, že počas letných prázdnin sa deti nechcú učiť? Naše júlové stretnutie v Trnave nás presvedčilo o pravom opaku. V nádhernom prostredí záhradnej čitárne Knižnice Juraja Fándlyho v Trnave sme zažili výnimočné dopoludnie, ktoré spojilo poznávanie prírody, tvorivosť a radosť zo spoločných zážitkov.`,
       `V spolupráci s oddelením pre deti sme v rámci Prázdninového superklubu zorganizovali zážitkový včelársky workshop pre deti a rodiny. Išlo o jediné podujatie v rámci projektu Včely ľuďom určené širokej verejnosti. Mimoriadne nás potešil obrovský záujem, pretože na jednom workshope sa stretlo viac ako 70 účastníkov! Výnimočnosť tohto stretnutia spočívala aj v jeho vekovej rozmanitosti. Na jednom mieste sa stretli deti rôznych vekových kategórií, ktoré spájala zvedavosť a chuť objavovať. Prostredníctvom interaktívnych aktivít sme spoločne spoznávali život včiel, ich jedinečné schopnosti, spôsob komunikácie, fungovanie včelstva a nenahraditeľný význam opeľovačov pre našu prírodu.`,

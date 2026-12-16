@@ -3,94 +3,99 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- DOMOV -->
+
   <url>
-    <loc>https://oz-apitera.vercel.app/</loc>
+    <loc>https://www.apitera.sk/</loc>
   </url>
 
   <!-- O NAS -->
-  
 
   <url>
-    <loc>https://oz-apitera.vercel.app/o-apitere</loc>
+    <loc>https://www.apitera.sk/o-apitere</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/nas-tim</loc>
+    <loc>https://www.apitera.sk/nas-tim</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/nase-vcelnice</loc>
+    <loc>https://www.apitera.sk/nase-vcelnice</loc>
   </url>
 
   <!-- AKTIVITY -->
+
   <url>
-    <loc>https://oz-apitera.vercel.app/vzdelavanie</loc>
+    <loc>https://www.apitera.sk/vzdelavanie</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/veda-a-vyskum</loc>
+    <loc>https://www.apitera.sk/veda-a-vyskum</loc>
+  </url>
+
+  <!-- GRANTY -->
+
+  <url>
+    <loc>https://www.apitera.sk/granty</loc>
+  </url>
+
+  <!-- VCELy LUDOM -->
+
+  <url>
+    <loc>https://www.apitera.sk/univerzita-ludskosti-v-zavare</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/granty</loc>
-  </url>
-
-  <!-- VZDELAVACIE PROJEKTY -->
-  <url>
-    <loc>https://oz-apitera.vercel.app/univerzita-ludskosti-v-zavare</loc>
+    <loc>https://www.apitera.sk/vcelarske-vzdelavanie-pre-najmensich-v-bratislave</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/vcelarske-vzdelavanie-pre-najmensich-v-bratislave</loc>
+    <loc>https://www.apitera.sk/svetovy-den-vciel-v-trnave</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/svetovy-den-vciel-v-trnave</loc>
+    <loc>https://www.apitera.sk/svet-vciel-v-modre</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/svet-vciel-v-modre</loc>
+    <loc>https://www.apitera.sk/vcelie-tance-v-modranke</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/vcelie-tance-v-modranke</loc>
+    <loc>https://www.apitera.sk/vcelarsky-tyzden-v-brestovanoch</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/vcelarsky-tyzden-v-brestovanoch</loc>
+    <loc>https://www.apitera.sk/svet-vciel-v-kniznici-v-trnave</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/svet-vciel-v-kniznici-v-trnave</loc>
+    <loc>https://www.apitera.sk/svet-vciel-so-seniormi-v-trnave</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/svet-vciel-so-seniormi-v-trnave</loc>
+    <loc>https://www.apitera.sk/vceli-svet-na-vancurovej-v-trnave</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/vceli-svet-na-vancurovej-v-trnave</loc>
+    <loc>https://www.apitera.sk/vcelarstvo-v-topolcanoch</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/vcelarstvo-v-topolcanoch</loc>
+    <loc>https://www.apitera.sk/mali-vcelari-v-zavare</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/mali-vcelari-v-zavare</loc>
-  </url>
-
-  <url>
-    <loc>https://oz-apitera.vercel.app/finale-projektu-v-strkovci</loc>
+    <loc>https://www.apitera.sk/finale-projektu-v-strkovci</loc>
   </url>
 
   <!-- GDPR A COOKIES -->
+
   <url>
-    <loc>https://oz-apitera.vercel.app/ochrana-osobnych-udajov</loc>
+    <loc>https://www.apitera.sk/ochrana-osobnych-udajov</loc>
   </url>
 
   <url>
-    <loc>https://oz-apitera.vercel.app/cookies</loc>
+    <loc>https://www.apitera.sk/cookies</loc>
   </url>
 
 </urlset>

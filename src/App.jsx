@@ -1699,6 +1699,36 @@ function VzdelavanieNajmensichPage() {
           28. apríl 2026 | Deutsche Schule Bratislava
         </div>
 
+          {/* HLAVNÁ FOTOGRAFIA */}
+
+<figure style={{ margin: "12px 0 32px" }}>
+  <img
+    className="project-main-photo"
+    src="/images/bratislava/bratislava-hlavna.webp"
+    alt="Včelársky workshop pre deti v Deutsche Schule Bratislava"
+    width={1600}
+    height={1200}
+    decoding="async"
+    style={{
+      display: "block",
+      width: "100%",
+      height: "auto",
+      borderRadius: "20px",
+      boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
+    }}
+  />
+
+  <figcaption
+    style={{
+      marginTop: "12px",
+      fontSize: "14px",
+      color: "#8a6a2b",
+      textAlign: "center",
+    }}
+  >
+    Malí bádatelia vo svete včiel – 28. apríla 2026
+  </figcaption>
+</figure>
 
         {/* TEXT ČLÁNKU */}
 
@@ -1761,7 +1791,16 @@ function VzdelavanieNajmensichPage() {
           </p>
         </div>
 
-      </article>
+            </article>
+
+      {/* FOTOGALÉRIA Z PODUJATIA */}
+
+      <PhotoGallery
+        folder="/images/bratislava"
+        count={42}
+        title="Fotogaléria z Deutsche Schule Bratislava"
+      />
+
     </div>
   );
 }

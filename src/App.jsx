@@ -2203,6 +2203,135 @@ function VedaVyskumPage() {
 }
 
 /* =========================================================
+   STRÁNKA 404 – STRÁNKA SA NENAŠLA
+   ========================================================= */
+
+function NotFoundPage() {
+  const buttonStyle = {
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+    minHeight: "48px",
+    padding: "12px 22px",
+    boxSizing: "border-box",
+    borderRadius: "14px",
+    fontSize: "16px",
+    fontWeight: "bold",
+    textDecoration: "none",
+    lineHeight: "1.5",
+    textAlign: "center",
+  };
+
+  return (
+    <main
+      aria-labelledby="not-found-title"
+      style={{
+        maxWidth: "960px",
+        margin: "0 auto",
+        padding: "clamp(28px, 7vw, 72px) 20px",
+        boxSizing: "border-box",
+        minHeight: "55vh",
+        display: "grid",
+        alignItems: "center",
+      }}
+    >
+      <div
+        style={{
+          padding: "clamp(24px, 6vw, 56px)",
+          textAlign: "center",
+          border: "1px solid #ead7ac",
+          borderRadius: "24px",
+          background: "linear-gradient(145deg, #fffdf7, #fff7e8)",
+          boxShadow: "0 12px 36px rgba(138, 99, 20, 0.10)",
+        }}
+      >
+        <p
+          style={{
+            margin: "0 0 18px",
+            fontSize: "clamp(72px, 18vw, 142px)",
+            lineHeight: "1",
+            fontWeight: "bold",
+            letterSpacing: "-0.04em",
+            color: "#9b6300",
+          }}
+        >
+          404
+        </p>
+
+        <h1
+          id="not-found-title"
+          style={{
+            margin: "0 0 20px",
+            color: "#2f2416",
+            fontSize: "clamp(26px, 5vw, 40px)",
+            lineHeight: "1.2",
+          }}
+        >
+          Stránka sa nenašla
+        </h1>
+
+        <p
+          style={{
+            margin: "0 auto 30px",
+            maxWidth: "560px",
+            fontSize: "17px",
+            lineHeight: "1.7",
+            color: "#555",
+          }}
+        >
+          Je nám ľúto, požadovaná stránka neexistuje alebo bola presunutá.
+          Pokračujte na domovskú stránku, kde nájdete naše aktivity,
+          projekty a všetky informácie o OZ Apitera.
+        </p>
+
+        <div
+          style={{
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "12px",
+            justifyContent: "center",
+          }}
+        >
+          <Link
+            to="/"
+            style={{
+              ...buttonStyle,
+              color: "#ffffff",
+              background: "#9b6300",
+              border: "1px solid #9b6300",
+            }}
+          >
+            Späť na domovskú stránku
+          </Link>
+
+          <Link
+            to="/vzdelavanie"
+            style={{
+              ...buttonStyle,
+              color: "#5f4a1d",
+              background: "#ffffff",
+              border: "1px solid #ead7ac",
+            }}
+          >
+            Vzdelávacie aktivity
+          </Link>
+        </div>
+
+        <p style={{ margin: "24px 0 0", color: "#555", lineHeight: "1.6" }}>
+          Potrebujete pomoc?{" "}
+          <Link
+            to="/#kontakt"
+            style={{ color: "#805300", fontWeight: "bold" }}
+          >
+            Kontaktujte nás
+          </Link>
+        </p>
+      </div>
+    </main>
+  );
+}
+
+/* =========================================================
    HLAVNÝ KOMPONENT
    ========================================================= */
 
@@ -2711,6 +2840,8 @@ export default function OZApiteraWebsite() {
     }
   />
 ))}
+
+        <Route path="*" element={<NotFoundPage />} />
 
       </Routes>
 

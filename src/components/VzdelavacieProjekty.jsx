@@ -131,6 +131,23 @@ gallery: {
     date: "28. september 2026",
     place: "Materská škola, Zavar",
     description: "Hravé objavovanie prírody s deťmi z materskej školy a darovanie lipy pre opeľovače.",
+
+
+mainPhoto: {
+  src: "/images/zavar-skolka/zavar-skolka-hlavna.webp",
+  alt: "Včelárske vzdelávanie detí v materskej škole v Zavare",
+  width: 1600,
+  height: 900,
+  caption: "Veľké objavy malých včelárov v Zavare – 28. septembra 2026",
+},
+
+gallery: {
+  folder: "/images/zavar-skolka",
+  count: 18,
+  title: "Fotogaléria z materskej školy v Zavare",
+},
+
+
     paragraphs: [
       `Posledný septembrový pondelok sa v našom projekte Včely ľuďom niesol v znamení mimoriadne pestrého vzdelávacieho dňa. Našou prvou zastávkou bola materská škola v Zavare, kde nás privítali malí bádatelia s obrovskou dávkou zvedavosti, energie a chuti objavovať svet okolo seba.`,
       `Ako sa včielky medzi sebou rozprávajú? Kde bývajú? Ako vzniká med a prečo potrebujeme kvitnúce rastliny? Detská zvedavosť nepozná hranice a práve množstvo otázok, ktoré nám deti počas workshopu kládli, vytvorilo nádhernú atmosféru plnú spoločného objavovania.`,

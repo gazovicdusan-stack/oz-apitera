@@ -27,6 +27,23 @@ export const dalsieProjekty = [
     date: "23. jún 2026",
     place: "Základná škola, Modranka",
     description: "Zážitkové vzdelávanie žiakov prvého stupňa a podpora biodiverzity prostredníctvom kvitnúcej lúky.",
+
+
+mainPhoto: {
+  src: "/images/modranka/modranka-hlavna.webp",
+  alt: "Spoločná fotografia žiakov a účastníkov včelárskeho workshopu v Modranke",
+  width: 1600,
+  height: 1200,
+  caption: "Od včelích tancov ku kvitnúcej lúke v Modranke – 23. júna 2026",
+},
+
+gallery: {
+  folder: "/images/modranka",
+  count: 27,
+  title: "Fotogaléria zo základnej školy v Modranke",
+},
+
+
     paragraphs: [
       `Ako vidí včela svet? Ako ostatným včelám prezradí, kde sa nachádzajú kvitnúce rastliny? A prečo sú opeľovače také dôležité pre našu prírodu? Odpovede na tieto aj mnohé ďalšie otázky sme spoločne hľadali so žiakmi prvého stupňa základnej školy v Modranke, kam sme zavítali s projektom Včely ľuďom.`,
       `Prostredníctvom hier, pohybových aktivít a názorných ukážok sa žiaci na chvíľu preniesli do sveta včiel. Vyskúšali si proces opeľovania rastlín, komunikovali pomocou včelích tancov, objavovali zákonitosti života vo včelstve a zisťovali, ako sa včely dokážu brániť pred svojimi nepriateľmi. Veľkým zážitkom bolo skúmanie stavby tela včely pod stereomikroskopom, pozorovanie živého včelstva v prezentačnom úli a manipulácia so živými trúdmi. Žiaci sa zoznámili s včelárskymi pomôckami, vyskúšali si ochranný včelársky odev a v tvorivej dielni si vyrobili vlastné sviečky z včelieho vosku. Nechýbalo ani kreslenie včiel a súťaž o tematické ceny.`,

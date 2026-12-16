@@ -74,6 +74,21 @@ gallery: {
     date: "26. jún 2026",
     place: "Základná škola, Brestovany",
     description: "Včelársky workshop pre najmladších školákov v historickom areáli kaštieľa.",
+
+    mainPhoto: {
+  src: "/images/brestovany/brestovany-hlavna.webp",
+  alt: "Spoločná fotografia účastníkov včelárskeho workshopu v Brestovanoch",
+  width: 1200,
+  height: 1600,
+  caption: "Včelársky týždeň vyvrcholil v Brestovanoch – 26. júna 2026",
+},
+
+gallery: {
+  folder: "/images/brestovany",
+  count: 24,
+  title: "Fotogaléria zo základnej školy v Brestovanoch",
+},
+
     paragraphs: [
       `Po návšteve základných škôl v Modre a Modranke sme náš týždeň plný včiel, objavovania a zážitkového vzdelávania zavŕšili v Brestovanoch. Tentokrát nás privítalo výnimočné prostredie historického areálu kaštieľa, v ktorom sídli aj miestna základná škola.`,
       `So žiakmi prvého stupňa sme sa vydali na dobrodružnú cestu do sveta včiel. Prostredníctvom hier, pohybových aktivít a názorných ukážok sme objavovali, ako včely vnímajú svoje okolie, komunikujú, opeľujú rastliny a spolupracujú pri zabezpečovaní života celého včelstva. Deti sa na chvíľu samy premenili na usilovné opeľovače a vyskúšali si aj komunikáciu pomocou včelích tancov.`,

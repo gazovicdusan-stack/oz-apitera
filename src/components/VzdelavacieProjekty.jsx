@@ -164,6 +164,23 @@ gallery: {
     date: "24. september 2026",
     place: "Stredná odborná škola agrotechnická, Topoľčany",
     description: "Prepojenie včelárstva s poľnohospodárskou praxou a odborné skúmanie klieštika včelieho.",
+
+
+mainPhoto: {
+  src: "/images/topolcany/topolcany-hlavna.webp",
+  alt: "Účastníci včelárskeho workshopu na SOŠ agrotechnickej v Topoľčanoch",
+  width: 1600,
+  height: 900,
+  caption: "Včelárstvo pod lupou budúcich odborníkov v Topoľčanoch – 24. septembra 2026",
+},
+
+gallery: {
+  folder: "/images/topolcany",
+  count: 29,
+  title: "Fotogaléria zo SOŠ agrotechnickej v Topoľčanoch",
+},
+
+
     paragraphs: [
       `Akú úlohu zohrávajú opeľovače v poľnohospodárskej produkcii? Čo všetko ovplyvňuje zdravotný stav včelstiev? A ako môže nepatrný parazit predstavovať vážnu hrozbu pre celé včelie spoločenstvo? Aj týmto otázkam sme sa venovali počas nášho septembrového workshopu na Strednej odbornej škole agrotechnickej v Topoľčanoch.`,
       `Odborné zameranie školy nám poskytlo výbornú príležitosť posunúť náš vzdelávací program ešte viac do hĺbky. Naším cieľom nebolo iba predstaviť fascinujúci svet včiel, ale predovšetkým prepojiť poznatky z biológie, ekológie a včelárstva s poľnohospodárskou praxou a poukázať na ich vzájomné súvislosti.`,

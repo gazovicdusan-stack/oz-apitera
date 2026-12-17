@@ -1,18 +1,25 @@
-import { useState, useRef, useId } from "react";
+import { useState, useRef, useId, useLayoutEffect } from "react";
 
-/* =========================================================
-   UNIVERZÁLNA FOTOGALÉRIA OZ APITERA
-   ========================================================= */
+const PAGE_SIZE = 12;
 
-export default function PhotoGallery({
+/* Pri zmene galérie sa obnoví počet náhľadov aj stav lightboxu. */
+export default function PhotoGallery(props) {
+  return <Gallery key={props.folder} {...props} />;
+}
+
+function Gallery({
   folder,
   count,
   title = "Fotogaléria z podujatia",
 }) {
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [isOpen, setIsOpen] = useState(false);
 
   const dialogRef = useRef(null);
-  const titleId = useId();
+  const gridRef = useRef(null);
+  const focusIndexRef = useRef(null);
+  const gridId = useId();
 
   const photos = Array.from({ length: count }, (_, index) => {
     const number = String(index + 1).padStart(2, "0");
@@ -23,23 +30,40 @@ export default function PhotoGallery({
     };
   });
 
-  /* OTVORENIE FOTOGRAFIE */
+  const shownCount = Math.min(visibleCount, photos.length);
+  const hasMore = shownCount < photos.length;
 
-  const openPhoto = (index) => {
-    setCurrentIndex(index);
-
-    if (dialogRef.current && !dialogRef.current.open) {
-      dialogRef.current.showModal();
+  /* Po pridaní fotografií presunieme fokus na prvú novú fotografiu. */
+  useLayoutEffect(() => {
+    if (focusIndexRef.current !== null) {
+      gridRef.current?.children[focusIndexRef.current]?.focus();
+      focusIndexRef.current = null;
     }
+  }, [visibleCount]);
+
+  const loadMore = () => {
+    focusIndexRef.current = shownCount;
+    setVisibleCount((prev) => Math.min(prev + PAGE_SIZE, photos.length));
   };
 
-  /* ZATVORENIE FOTOGRAFIE */
+  const openPhoto = (index) => {
+    if (!dialogRef.current || dialogRef.current.open) return;
+
+    setCurrentIndex(index);
+    setIsOpen(true);
+    dialogRef.current.showModal();
+  };
 
   const closePhoto = () => {
     dialogRef.current?.close();
+    setIsOpen(false);
   };
 
-  /* PREDCHÁDZAJÚCA FOTOGRAFIA */
+  const handleClose = () => {
+    if (!dialogRef.current?.open) {
+      setIsOpen(false);
+    }
+  };
 
   const previousPhoto = () => {
     setCurrentIndex((prev) =>
@@ -47,15 +71,11 @@ export default function PhotoGallery({
     );
   };
 
-  /* NASLEDUJÚCA FOTOGRAFIA */
-
   const nextPhoto = () => {
     setCurrentIndex((prev) =>
       prev === photos.length - 1 ? 0 : prev + 1
     );
   };
-
-  /* OVLÁDANIE KLÁVESNICOU */
 
   const handleKeyDown = (event) => {
     if (event.key === "ArrowLeft") {
@@ -69,28 +89,21 @@ export default function PhotoGallery({
     }
   };
 
-  if (photos.length === 0) {
-    return null;
-  }
+  if (photos.length === 0) return null;
 
   return (
     <section className="project-gallery">
-
-      {/* NADPIS GALÉRIE */}
-
       <div className="gallery-heading">
         <h2>{title}</h2>
 
-        <span className="gallery-count">
-          {photos.length} fotografií
+        <span className="gallery-count" aria-live="polite">
+          {shownCount} / {photos.length} fotografií
         </span>
       </div>
 
-
-      {/* MRIEŽKA FOTOGRAFIÍ */}
-
-      <div className="gallery-grid">
-        {photos.map((photo, index) => (
+      {/* Zobrazíme iba aktuálnu dávku náhľadov. */}
+      <div className="gallery-grid" id={gridId} ref={gridRef}>
+        {photos.slice(0, shownCount).map((photo, index) => (
           <button
             key={photo.full}
             type="button"
@@ -105,39 +118,49 @@ export default function PhotoGallery({
               decoding="async"
             />
 
-            <span className="gallery-overlay">
+            <span className="gallery-overlay" aria-hidden="true">
               ⊕
             </span>
           </button>
         ))}
       </div>
 
+      {hasMore && (
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "center",
+            marginTop: "24px",
+          }}
+        >
+          <button
+            type="button"
+            className="grant-primary-button"
+            aria-controls={gridId}
+            onClick={loadMore}
+            style={{ cursor: "pointer", maxWidth: "100%" }}
+          >
+            Načítať ďalšie fotografie
+          </button>
+        </div>
+      )}
 
-      {/* ZVÄČŠENÁ FOTOGRAFIA - LIGHTBOX */}
-
+      {/* Veľký obrázok sa vytvorí až po otvorení lightboxu. */}
       <dialog
         ref={dialogRef}
         className="gallery-lightbox"
-        aria-labelledby={titleId}
+        aria-label="Zväčšená fotografia"
         onKeyDown={handleKeyDown}
+        onClose={handleClose}
         onClick={(event) => {
           if (event.target === event.currentTarget) {
             closePhoto();
           }
         }}
       >
-
         <div className="lightbox-content">
-
-          {/* HORNÁ LIŠTA */}
-
           <div className="lightbox-toolbar">
-
-            <span
-              id={titleId}
-              className="lightbox-counter"
-              aria-live="polite"
-            >
+            <span className="lightbox-counter" aria-live="polite">
               {currentIndex + 1} / {photos.length}
             </span>
 
@@ -149,14 +172,9 @@ export default function PhotoGallery({
             >
               ✕
             </button>
-
           </div>
 
-
-          {/* FOTOGRAFIA */}
-
           <div className="lightbox-image-area">
-
             <button
               type="button"
               className="lightbox-arrow"
@@ -166,11 +184,14 @@ export default function PhotoGallery({
               ❮
             </button>
 
-            <img
-              src={photos[currentIndex].full}
-              alt={`Zväčšená fotografia ${currentIndex + 1}`}
-              className="lightbox-image"
-            />
+            {isOpen && (
+              <img
+                src={photos[currentIndex].full}
+                alt={`Zväčšená fotografia ${currentIndex + 1}`}
+                className="lightbox-image"
+                decoding="async"
+              />
+            )}
 
             <button
               type="button"
@@ -180,20 +201,13 @@ export default function PhotoGallery({
             >
               ❯
             </button>
-
           </div>
-
-
-          {/* POMOCNÝ TEXT */}
 
           <div className="lightbox-hint">
             Na prepínanie fotografií použite šípky.
           </div>
-
         </div>
-
       </dialog>
-
     </section>
   );
 }

@@ -260,7 +260,7 @@ function OApiterePage() {
             padding: "26px",
             background:
               "linear-gradient(to bottom right, #fff8e5, #fff1cc)",
-            borderLeft: "5px solid #c27c00",
+            borderLeft: "5px solid #956000",
             borderRadius: "16px",
           }}
         >
@@ -837,7 +837,7 @@ function NaseVcelnicePage() {
   style={{
     fontSize: "13px",
     lineHeight: "1.6",
-    color: "#777",
+    color: "#666",
     marginTop: "10px",
   }}
 >
@@ -1228,7 +1228,7 @@ function VzdelavaniePage() {
     padding: "26px",
     background:
       "linear-gradient(to bottom right, #fff8e5, #fff1cc)",
-    borderLeft: "5px solid #c27c00",
+    borderLeft: "5px solid #956000",
     borderRadius: "16px",
   }}
 >
@@ -2124,7 +2124,7 @@ function VedaVyskumPage() {
             rel="noreferrer"
             style={{
               display: "inline-block",
-              background: "#c27c00",
+              background: "#956000",
               color: "white",
               textDecoration: "none",
               fontWeight: "bold",
@@ -2223,7 +2223,7 @@ function NotFoundPage() {
   };
 
   return (
-    <main
+    <section
       aria-labelledby="not-found-title"
       style={{
         maxWidth: "960px",
@@ -2327,7 +2327,7 @@ function NotFoundPage() {
           </Link>
         </p>
       </div>
-    </main>
+    </section>
   );
 }
 
@@ -2438,6 +2438,19 @@ export default function OZApiteraWebsite() {
           HEADER
           ===================================================== */}
 
+      <a
+        className="skip-to-content"
+        href="#main-content"
+        onClick={(event) => {
+          event.preventDefault();
+          const main = document.getElementById("main-content");
+          main?.focus({ preventScroll: true });
+          main?.scrollIntoView({ block: "start" });
+        }}
+      >
+        Preskočiť na obsah
+      </a>
+
       <header
         className="main-header"
         style={{
@@ -2491,7 +2504,7 @@ export default function OZApiteraWebsite() {
                 style={{
                   fontSize: "28px",
                   fontWeight: "bold",
-                  color: "#c27c00",
+                  color: "#956000",
                 }}
               >
                 Apitera
@@ -2513,6 +2526,11 @@ export default function OZApiteraWebsite() {
           <button
             type="button"
             className="mobile-menu-button"
+            aria-expanded={showMobileMenu}
+            aria-controls={showMobileMenu ? "mobile-navigation" : undefined}
+            onKeyDown={(event) => {
+              if (event.key === "Escape") closeMobileMenu();
+            }}
             onClick={() => {
               if (showMobileMenu) {
                 closeMobileMenu();
@@ -2531,6 +2549,7 @@ export default function OZApiteraWebsite() {
 
           <nav
             className="main-nav"
+            aria-label="Hlavná navigácia"
             style={{
               display: "flex",
               alignItems: "center",
@@ -2560,17 +2579,50 @@ export default function OZApiteraWebsite() {
                 alignItems: "center",
               }}
               onMouseEnter={() => setShowAboutMenu(true)}
-              onMouseLeave={() => setShowAboutMenu(false)}
+              onMouseLeave={(event) => {
+                if (!event.currentTarget.contains(document.activeElement)) {
+                  setShowAboutMenu(false);
+                }
+              }}
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget)) {
+                  setShowAboutMenu(false);
+                }
+              }}
+              onKeyDown={(event) => {
+                if (event.key === "Escape") {
+                  event.stopPropagation();
+                  event.currentTarget.querySelector("button")?.focus();
+                  setShowAboutMenu(false);
+                }
+              }}
+              onClick={(event) => {
+                if (event.target.closest("a")) {
+                  setShowAboutMenu(false);
+                  if (event.detail === 0) {
+                    requestAnimationFrame(() => document.getElementById("main-content")?.focus({ preventScroll: true }));
+                  }
+                }
+              }}
             >
               <button
                 type="button"
+                aria-expanded={showAboutMenu}
+                aria-controls={showAboutMenu ? "desktop-about-submenu" : undefined}
+                onClick={(event) => {
+                  if (event.detail === 0) {
+                    setShowAboutMenu((open) => !open);
+                  } else {
+                    setShowAboutMenu(true);
+                  }
+                }}
                 style={navDropdownTriggerStyle}
               >
                 O nás
               </button>
 
               {showAboutMenu && (
-                <div style={goldDropdownMenuStyle}>
+                <div id="desktop-about-submenu" style={goldDropdownMenuStyle}>
                   <Link
                     to="/o-apitere"
                     style={goldDropdownItemStyle}
@@ -2604,17 +2656,50 @@ export default function OZApiteraWebsite() {
                 alignItems: "center",
               }}
               onMouseEnter={() => setShowActivitiesMenu(true)}
-              onMouseLeave={() => setShowActivitiesMenu(false)}
+              onMouseLeave={(event) => {
+                if (!event.currentTarget.contains(document.activeElement)) {
+                  setShowActivitiesMenu(false);
+                }
+              }}
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget)) {
+                  setShowActivitiesMenu(false);
+                }
+              }}
+              onKeyDown={(event) => {
+                if (event.key === "Escape") {
+                  event.stopPropagation();
+                  event.currentTarget.querySelector("button")?.focus();
+                  setShowActivitiesMenu(false);
+                }
+              }}
+              onClick={(event) => {
+                if (event.target.closest("a")) {
+                  setShowActivitiesMenu(false);
+                  if (event.detail === 0) {
+                    requestAnimationFrame(() => document.getElementById("main-content")?.focus({ preventScroll: true }));
+                  }
+                }
+              }}
             >
               <button
                 type="button"
+                aria-expanded={showActivitiesMenu}
+                aria-controls={showActivitiesMenu ? "desktop-activities-submenu" : undefined}
+                onClick={(event) => {
+                  if (event.detail === 0) {
+                    setShowActivitiesMenu((open) => !open);
+                  } else {
+                    setShowActivitiesMenu(true);
+                  }
+                }}
                 style={navDropdownTriggerStyle}
               >
                 Aktivity
               </button>
 
               {showActivitiesMenu && (
-                <div style={goldDropdownMenuStyle}>
+                <div id="desktop-activities-submenu" style={goldDropdownMenuStyle}>
                   <Link
                     to="/vzdelavanie"
                     style={goldDropdownItemStyle}
@@ -2658,7 +2743,23 @@ export default function OZApiteraWebsite() {
               ================================================= */}
 
           {showMobileMenu && (
-            <div className="mobile-menu">
+            <div
+              className="mobile-menu"
+              id="mobile-navigation"
+              role="navigation"
+              aria-label="Mobilná navigácia"
+              onKeyDown={(event) => {
+                if (event.key === "Escape") {
+                  closeMobileMenu();
+                  document.querySelector(".mobile-menu-button")?.focus();
+                }
+              }}
+              onClick={(event) => {
+                if (event.detail === 0 && event.target.closest("a")) {
+                  requestAnimationFrame(() => document.getElementById("main-content")?.focus({ preventScroll: true }));
+                }
+              }}
+            >
 
               <a
                 href="/"
@@ -2676,14 +2777,16 @@ export default function OZApiteraWebsite() {
               <button
                 type="button"
                 className="mobile-menu-dropdown-button"
-                onClick={() => setShowMobileAbout(!showMobileAbout)}
+                aria-expanded={showMobileAbout}
+                aria-controls={showMobileAbout ? "mobile-about-submenu" : undefined}
+                onClick={() => setShowMobileAbout((open) => !open)}
               >
                 <span>O nás</span>
-                <span>{showMobileAbout ? "−" : "+"}</span>
+                <span aria-hidden="true">{showMobileAbout ? "−" : "+"}</span>
               </button>
 
               {showMobileAbout && (
-                <div className="mobile-submenu">
+                <div className="mobile-submenu" id="mobile-about-submenu">
                   <Link
                     to="/o-apitere"
                     className="mobile-submenu-item"
@@ -2715,16 +2818,16 @@ export default function OZApiteraWebsite() {
               <button
                 type="button"
                 className="mobile-menu-dropdown-button"
-                onClick={() =>
-                  setShowMobileActivities(!showMobileActivities)
-                }
+                aria-expanded={showMobileActivities}
+                aria-controls={showMobileActivities ? "mobile-activities-submenu" : undefined}
+                onClick={() => setShowMobileActivities((open) => !open)}
               >
                 <span>Aktivity</span>
-                <span>{showMobileActivities ? "−" : "+"}</span>
+                <span aria-hidden="true">{showMobileActivities ? "−" : "+"}</span>
               </button>
 
               {showMobileActivities && (
-                <div className="mobile-submenu">
+                <div className="mobile-submenu" id="mobile-activities-submenu">
                   <Link
                     to="/vzdelavanie"
                     className="mobile-submenu-item"
@@ -2783,6 +2886,7 @@ export default function OZApiteraWebsite() {
 
 <SEO />
 
+      <main id="main-content" tabIndex={-1}>
       <Routes>
 
         <Route
@@ -2844,6 +2948,7 @@ export default function OZApiteraWebsite() {
         <Route path="*" element={<NotFoundPage />} />
 
       </Routes>
+      </main>
 
       {/* =====================================================
           FOOTER
@@ -2854,7 +2959,7 @@ export default function OZApiteraWebsite() {
           borderTop: "1px solid #eee",
           padding: "24px",
           textAlign: "center",
-          color: "#777",
+          color: "#666",
           background: "#fffdf9",
         }}
       >
@@ -3916,23 +4021,30 @@ function KontaktSection() {
               marginTop: "18px",
             }}
           >
-            <input
-              type="text"
-              placeholder="Meno a priezvisko"
-              style={inputStyle}
-            />
+            <label className="contact-field">
+              Meno a priezvisko
+              <input
+                type="text"
+                name="name"
+                autoComplete="name"
+                style={inputStyle}
+              />
+            </label>
 
-            <input
-              type="email"
-              placeholder="E-mail"
-              style={inputStyle}
-            />
+            <label className="contact-field">
+              E-mail
+              <input
+                type="email"
+                name="email"
+                autoComplete="email"
+                style={inputStyle}
+              />
+            </label>
 
-            <textarea
-              placeholder="Vaša správa"
-              rows="5"
-              style={inputStyle}
-            />
+            <label className="contact-field">
+              Vaša správa
+              <textarea name="message" rows="5" style={inputStyle} />
+            </label>
 
             <button style={primaryButtonButton}>
               Odoslať správu
@@ -3986,7 +4098,7 @@ const inputStyle = {
 
 const primaryButton = {
   display: "inline-block",
-  background: "#c27c00",
+  background: "#956000",
   color: "white",
   padding: "14px 22px",
   borderRadius: "14px",
@@ -4006,7 +4118,7 @@ const secondaryButton = {
 };
 
 const primaryButtonButton = {
-  background: "#c27c00",
+  background: "#956000",
   color: "white",
   border: "none",
   padding: "14px 20px",
@@ -4031,7 +4143,7 @@ const navItemStyle = {
 
 const navButtonStyle = {
   textDecoration: "none",
-  background: "#c27c00",
+  background: "#956000",
   color: "white",
   fontWeight: "bold",
   padding: "10px 16px",
@@ -4115,7 +4227,7 @@ const educationCardStyle = {
 const educationLabelStyle = {
   fontSize: "14px",
   fontWeight: "bold",
-  color: "#c27c00",
+  color: "#956000",
   marginBottom: "10px",
 };
 

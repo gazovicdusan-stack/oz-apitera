@@ -6,7 +6,7 @@ import { Link } from "react-router";
 
 function LegalLayout({ title, children }) {
   return (
-    <main className="legal-page">
+    <div className="legal-page">
       <h1>{title}</h1>
 
       {children}
@@ -16,7 +16,7 @@ function LegalLayout({ title, children }) {
           ← Späť na domovskú stránku
         </Link>
       </div>
-    </main>
+    </div>
   );
 }
 

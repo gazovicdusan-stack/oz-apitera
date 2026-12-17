@@ -1108,6 +1108,9 @@ function HeroSection() {
             <img
               src="/logo.webp"
               alt="Logo Apitera"
+              width={1000}
+              height={1000}
+              fetchPriority="high"
               style={{
                 width: "100%",
                 maxWidth: "450px",
@@ -1136,7 +1139,7 @@ function HeroSection() {
             }}
           >
             <div>
-              <h3
+              <h2 className="hero-mission-title"
                 style={{
                   fontSize: "30px",
                   marginTop: 0,
@@ -1145,7 +1148,7 @@ function HeroSection() {
                 }}
               >
                 Naše poslanie
-              </h3>
+              </h2>
 
               <p
                 style={{

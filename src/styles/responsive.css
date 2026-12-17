@@ -464,7 +464,8 @@ span {
     height: auto !important;
   }
 
-  .hero-card h3 {
+  .hero-card .hero-mission-title {
+    line-height: normal !important;
     font-size: 26px !important;
     margin-bottom: 14px !important;
   }
@@ -807,7 +808,8 @@ span {
     max-width: 260px !important;
   }
 
-  .hero-card h3 {
+  .hero-card .hero-mission-title {
+    line-height: normal !important;
     font-size: 23px !important;
   }
 
@@ -1783,7 +1785,7 @@ span {
     overflow-y: auto;
   }
 
-  .hero-back h3 {
+  .hero-back .hero-mission-title {
     font-size: 26px !important;
   }
 
@@ -1807,7 +1809,7 @@ span {
     align-items: flex-start !important;
   }
 
-  .hero-back h3 {
+  .hero-back .hero-mission-title {
     font-size: 24px !important;
     margin-bottom: 14px !important;
   }

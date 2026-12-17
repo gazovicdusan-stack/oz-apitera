@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="sk">
   <head>
@@ -7,7 +6,14 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0" />
 
+    <!-- OPTIMALIZÁCIA NAČÍTAVANIA LOGA -->
+
+    <link rel="preload"
+          as="image"
+          href="/logo.webp" />
+
     <!-- FAVICON APITERA -->
+
     <link rel="icon"
           type="image/x-icon"
           href="/apitera-favicon.ico" />
@@ -18,6 +24,7 @@
           href="/apitera-favicon.png" />
 
     <!-- SEO -->
+
     <title>Apitera – Včelárstvom spájame ľudí, prírodu a poznanie</title>
 
     <meta name="description"
@@ -32,7 +39,7 @@
     <meta name="theme-color"
           content="#c27c00" />
 
-    <!-- OPEN GRAPH – SOCIALNE SIETE -->
+    <!-- OPEN GRAPH – SOCIÁLNE SIETE -->
 
     <meta property="og:type"
           content="website" />
@@ -49,108 +56,106 @@
     <meta property="og:description"
           content="Spoznajte svet včiel, naše vzdelávacie aktivity, apiterapiu a vedeckú činnosť občianskeho združenia Apitera." />
 
+    <!-- OBRÁZOK PRI ZDIEĽANÍ STRÁNKY -->
 
-<!-- OBRAZOK PRI ZDIELANI STRANKY -->
+    <meta property="og:url"
+          content="https://www.apitera.sk/" />
 
-<meta property="og:url"
-      content="https://www.apitera.sk/" />
+    <meta property="og:image"
+          content="https://www.apitera.sk/og-image.jpg" />
 
-<meta property="og:image"
-      content="https://www.apitera.sk/og-image.jpg" />
+    <meta property="og:image:secure_url"
+          content="https://www.apitera.sk/og-image.jpg" />
 
-<meta property="og:image:secure_url"
-      content="https://www.apitera.sk/og-image.jpg" />
+    <meta property="og:image:type"
+          content="image/jpeg" />
 
-<meta property="og:image:type"
-      content="image/jpeg" />
+    <meta property="og:image:width"
+          content="1200" />
 
-<meta property="og:image:width"
-      content="1200" />
+    <meta property="og:image:height"
+          content="630" />
 
-<meta property="og:image:height"
-      content="630" />
+    <meta property="og:image:alt"
+          content="Apitera – logo občianskeho združenia a slogan Včelárstvom spájame ľudí, prírodu a poznanie." />
 
-<meta property="og:image:alt"
-      content="Apitera – logo občianskeho združenia a slogan Včelárstvom spájame ľudí, prírodu a poznanie." />
+    <!-- TWITTER / X -->
 
-<!-- TWITTER / X -->
+    <meta name="twitter:card"
+          content="summary_large_image" />
 
-<meta name="twitter:card"
-      content="summary_large_image" />
+    <meta name="twitter:title"
+          content="Apitera – Včelárstvom spájame ľudí, prírodu a poznanie" />
 
-<meta name="twitter:title"
-      content="Apitera – Včelárstvom spájame ľudí, prírodu a poznanie" />
+    <meta name="twitter:description"
+          content="Spoznajte svet včiel, naše vzdelávacie aktivity, apiterapiu a vedeckú činnosť." />
 
-<meta name="twitter:description"
-      content="Spoznajte svet včiel, naše vzdelávacie aktivity, apiterapiu a vedeckú činnosť." />
+    <meta name="twitter:image"
+          content="https://www.apitera.sk/og-image.jpg" />
 
-<meta name="twitter:image"
-      content="https://www.apitera.sk/og-image.jpg" />
+    <!-- ŠTRUKTÚROVANÉ DÁTA APITERA – JSON-LD -->
 
-
-<!-- STRUKTUROVANE DATA APITERA – JSON-LD -->
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    <script type="application/ld+json">
     {
-      "@type": "Organization",
-      "@id": "https://www.apitera.sk/#organization",
-      "name": "Apitera",
-      "alternateName": "OZ Apitera",
-      "url": "https://www.apitera.sk/",
-      "image": "https://www.apitera.sk/images/vcelnice/nase-vcelnice.webp",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.apitera.sk/logo.webp",
-        "width": 1000,
-        "height": 1000
-      },
-      "description": "Občianske združenie spájajúce včelársku tradíciu, environmentálne vzdelávanie, apiterapiu, vedeckú činnosť a ochranu prírody.",
-      "slogan": "Včelárstvom spájame ľudí, prírodu a poznanie.",
-      "email": "oz.apitera@gmail.com",
-      "telephone": "+421917522771",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "IČO",
-        "value": "57218595"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Lovčická 527/12",
-        "addressLocality": "Brestovany",
-        "addressRegion": "Trnavský kraj",
-        "postalCode": "919 27",
-        "addressCountry": "SK"
-      },
-      "sameAs": [
-        "https://www.facebook.com/profile.php?id=61583201130492",
-        "https://www.instagram.com/apitera.oz/"
-      ],
-      "knowsAbout": [
-        "Včelárstvo",
-        "Apiterapia",
-        "Environmentálne vzdelávanie",
-        "Biodiverzita",
-        "Ochrana prírody",
-        "Vedecký výskum"
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.apitera.sk/#organization",
+          "name": "Apitera",
+          "alternateName": "OZ Apitera",
+          "url": "https://www.apitera.sk/",
+          "image": "https://www.apitera.sk/images/vcelnice/nase-vcelnice.webp",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.apitera.sk/logo.webp",
+            "width": 1000,
+            "height": 1000
+          },
+          "description": "Občianske združenie spájajúce včelársku tradíciu, environmentálne vzdelávanie, apiterapiu, vedeckú činnosť a ochranu prírody.",
+          "slogan": "Včelárstvom spájame ľudí, prírodu a poznanie.",
+          "email": "oz.apitera@gmail.com",
+          "telephone": "+421917522771",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "IČO",
+            "value": "57218595"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Lovčická 527/12",
+            "addressLocality": "Brestovany",
+            "addressRegion": "Trnavský kraj",
+            "postalCode": "919 27",
+            "addressCountry": "SK"
+          },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61583201130492",
+            "https://www.instagram.com/apitera.oz/"
+          ],
+          "knowsAbout": [
+            "Včelárstvo",
+            "Apiterapia",
+            "Environmentálne vzdelávanie",
+            "Biodiverzita",
+            "Ochrana prírody",
+            "Vedecký výskum"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.apitera.sk/#website",
+          "url": "https://www.apitera.sk/",
+          "name": "Apitera",
+          "alternateName": "OZ Apitera",
+          "inLanguage": "sk-SK",
+          "publisher": {
+            "@id": "https://www.apitera.sk/#organization"
+          }
+        }
       ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.apitera.sk/#website",
-      "url": "https://www.apitera.sk/",
-      "name": "Apitera",
-      "alternateName": "OZ Apitera",
-      "inLanguage": "sk-SK",
-      "publisher": {
-        "@id": "https://www.apitera.sk/#organization"
-      }
     }
-  ]
-}
-</script>
+    </script>
 
   </head>
 

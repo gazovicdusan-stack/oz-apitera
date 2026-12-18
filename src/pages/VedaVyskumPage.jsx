@@ -146,7 +146,7 @@ export default function VedaVyskumPage() {
           </a>
 
           <a
-            href="https://doi.org/10.11118/978-80-7701-025-2-0034"
+            href="https://doi.mendelu.cz/artkey/doi-990008-1000_apitherapy-as-an-innovative-element-in-recreational-tourism-development.php"
             target="_blank"
             rel="noreferrer"
             style={{
@@ -160,7 +160,7 @@ export default function VedaVyskumPage() {
               border: "1px solid #ead7ac",
             }}
           >
-            Otvoriť DOI
+            Otvoriť u vydavateľa
           </a>
         </div>
 
